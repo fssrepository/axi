@@ -1,0 +1,35 @@
+.research-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 6%; align-items: start }
+.research-layout > div > p { margin-bottom: 30px }
+details { border-top: 1px solid var(--line) }
+details:last-child { border-bottom: 1px solid var(--line) }
+summary { display: flex; align-items: center; padding: 21px 0; gap: 18px; font-size: 16px; font-weight: 500; line-height: 1.4; list-style: none; cursor: pointer }
+summary::-webkit-details-marker { display: none }
+summary:hover { color: var(--accent) }
+summary .mono { white-space: nowrap; letter-spacing: 0 }
+summary::after { content: '+'; color: var(--muted); font-size: 22px; font-weight: 350; margin-left: auto }
+details[open] summary::after { content: '−' }
+details p { padding: 0 16px 21px 55px; font-size: 15px }
+.experiment { border-radius: 16px; background: linear-gradient(130deg,#171529,#101017); padding: clamp(24px, 2.8vw, 42px); border: 1px solid #333148 }
+.experiment h3 { margin: 14px 0 }
+.experiment p { font-size: 15px }
+.length { display: flex; align-items: center; gap: 6px; margin: 28px 0 18px; font-size: 14px }
+.length button { background: #1d1b2b; border: 1px solid #39374c; border-radius: 7px; padding: 6px 12px; min-width: 44px }
+.length button:first-child { margin-left: auto }
+.length button:hover { border-color: var(--accent) }
+.length button[aria-pressed=true] { border-color: var(--accent); background: #433767 }
+.cells { display: flex; gap: 1%; margin-bottom: 14px }
+.cells i { flex: 1; height: 34px; border-radius: 3px; background: #292935 }
+.cells i:nth-child(8) { margin-right: 3% }
+.cells .used { background: #aa91f9 }
+.cells .extra { background: #fcb880 }
+.result { display: flex; align-items: center; font-size: 14px; gap: 8px; color: #77dfcb }
+.result svg { flex: none }
+.result.warning { color: #fcb880 }
+@media (max-width: 900px) {
+  .research-layout { grid-template-columns: 1fr; gap: 28px }
+  .research-layout > div > p { font-size: 15px }
+  summary { font-size: 15px; padding-block: 16px; gap: 12px }
+  details p { padding-left: 0 }
+  .experiment { padding: 20px }
+  .length button { min-width: 38px; padding-inline: 8px }
+}

@@ -1,0 +1,46 @@
+#migration { background: linear-gradient(160deg,#0e0e19,#090910) }
+.explanation { max-width: 700px; margin-top: -12px }
+.bridge { display: grid; grid-template-columns: minmax(0,1fr) 24% minmax(0,1fr); margin: 36px 0 22px; align-items: stretch }
+.code-pane { background: var(--bg); border: 1px solid #2e2f40; border-radius: 14px; overflow: hidden }
+.code-pane label {
+  position: relative; display: flex; padding: 14px 20px; align-items: center; gap: 12px;
+  background: #14141e; border-bottom: 1px solid var(--line);
+}
+.code-pane .mono { color: var(--muted); margin-right: auto }
+.code-pane select { appearance: none; padding: 4px 34px 4px 12px; background: #1c1c2a; border: 1px solid #39394c; border-radius: 6px; font-size: 15px; font-weight: 550; color: white }
+.code-pane label svg { position: absolute; right: 31px; pointer-events: none }
+.code-pane pre { overflow: auto; margin: 0; font-size: clamp(12px,1vw,15px); padding: 24px 20px; line-height: 1.8; color: #cec3f5 }
+.contract { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; background: radial-gradient(ellipse,#8652ff1f,transparent 70%) }
+.contract h3 { margin: 10px 0 12px; font-size: 21px }
+.contract code { color: var(--accent); font-size: 14px }
+.contract span { color: var(--muted); font-size: 13px; margin-top: 4px }
+.contract svg { position: absolute; color: var(--accent); stroke-width: 1.5 }
+.contract .in { left: 7% }
+.contract .out { right: 7% }
+.migration-caption, .migration-caption div { display: flex; align-items: center; gap: 12px; font-size: 15px }
+.migration-caption { justify-content: space-between }
+.migration-caption div svg { color: #66dabf; flex: none }
+.migration-caption .button { min-height: 38px; font-size: 13px; white-space: nowrap; padding: 0 14px }
+.migration-caption .button svg { transform: rotate(90deg) }
+.note { margin-top: 14px; font-size: 13px }
+@media (max-width: 1050px) {
+  .contract svg { width: 16px }
+  .contract .in { left: 3% }
+  .contract .out { right: 3% }
+  .contract h3 { font-size: 18px }
+  .code-pane pre { padding-inline: 12px }
+}
+@media (max-width: 900px) {
+  .bridge { display: flex; flex-direction: column; margin-top: 25px }
+  .contract { margin-block: 10px; padding-block: 30px }
+  .contract h3 { margin-block: 6px }
+  .contract img { display: none }
+  .contract svg { transform: rotate(90deg) }
+  .contract .in { left: auto; top: 0 }
+  .contract .out { right: auto; bottom: 0 }
+  .code-pane label { padding-block: 9px }
+  .code-pane pre { padding-block: 16px; white-space: pre-wrap; overflow-wrap: anywhere }
+  .migration-caption { align-items: start; flex-direction: column; gap: 18px }
+  .migration-caption .button svg { transform: none }
+  .explanation { margin-top: 0; font-size: 15px }
+}

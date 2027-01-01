@@ -1,0 +1,52 @@
+#architecture { padding-top: clamp(42px, 3.65vw, 58px) }
+.components { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: clamp(10px, 1.15vw, 20px) }
+.components button {
+  position: relative; display: flex; flex-direction: column; align-items: start;
+  border-radius: 14px; padding: clamp(17px, 1.6vw, 26px); text-align: left;
+  background: linear-gradient(125deg,#14151f,#0e0f17); border: 1px solid #282934;
+}
+.components button:hover { border-color: color-mix(in srgb,var(--tone) 55%,#111) }
+.components button[aria-pressed=true] {
+  border-color: var(--tone);
+  background: radial-gradient(ellipse at top left, color-mix(in srgb,var(--tone) 20%,transparent),transparent 90%),#141422;
+}
+.glyph { width: 34px; height: 34px; stroke-width: 1.7; color: var(--tone); margin-bottom: 24px; filter: drop-shadow(0 0 11px color-mix(in srgb,var(--tone) 32%,transparent)) }
+.corner { position: absolute; right: 15px; top: 16px; height: 16px; width: 16px; color: #777989 }
+button[aria-pressed=true] .corner, .components button:hover .corner { color: var(--tone) }
+.components strong { font-size: 21px; line-height: 1.35; letter-spacing: -.03em; font-weight: 560 }
+.components button span { font-size: 14px; color: var(--muted); margin-top: 3px }
+#component-detail {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 5%; align-items: center;
+  margin-top: 20px; padding: clamp(24px, 2.7vw, 44px); border-radius: 16px;
+  border: 1px solid var(--line); background: linear-gradient(100deg,#101119,#0d0e15);
+}
+#component-detail h3 { margin: 12px 0 }
+#component-detail p { font-size: 15px }
+#component-detail .mono, .flow svg { color: var(--tone) }
+.flow > div { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; font-size: 14px; font-weight: 520 }
+.flow span { display: flex; gap: 12px; align-items: center }
+.flow svg { flex: none }
+@media (max-width: 1000px) {
+  .components { grid-template-columns: repeat(3, 1fr) }
+  .components button { padding: 18px }
+  .glyph { margin-bottom: 14px }
+  .flow > div { gap: 8px; font-size: 13px }
+  .flow span { gap: 8px }
+}
+@media (max-width: 760px) {
+  #architecture .section-title { gap: 8px }
+  .components { gap: 8px }
+  .components button { border-radius: 10px; padding: 14px 10px }
+  .components strong { font-size: 17px }
+  .components button span { font-size: clamp(10px, 2.9vw, 13px); letter-spacing: -.02em }
+  .glyph { width: 26px; height: 26px }
+  .corner { width: 13px; top: 10px; right: 8px }
+  #component-detail { grid-template-columns: 1fr; gap: 20px; padding: 21px }
+  .flow > div { margin-bottom: 12px }
+  #component-detail p { font-size: 14px }
+}
+@media (max-width: 380px) {
+  .components { grid-template-columns: repeat(2, 1fr) }
+  .flow > div { flex-direction: column; align-items: start }
+  .flow svg { transform: rotate(90deg) }
+}
