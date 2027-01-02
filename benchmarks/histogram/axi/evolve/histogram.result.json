@@ -1,0 +1,194 @@
+{
+  "schema": "axi.evolve.info/v1",
+  "workloads": [
+    {
+      "scope": "local/histogram-u8-mixed-n4096-v1",
+      "revision": "96e9086015a0f626ff142daf7dd80b9c8b43b119514b0f7fc31ca9ac80d375b1",
+      "targets": {
+        "linux-x86_64-sysv-program/v1": [
+          {
+            "processor": "13th Gen Intel(R) Core(TM) i5-1335U",
+            "environment": "ef2659f49778f6e5716b345751ba931168a96e4fee19a87bbeb6e708694078b1",
+            "build_key": "9115cc7c1730b77e0f1706640e995d37f60ade6fc0c76f1a5ccabb9ff4ffb2ce",
+            "validation": {
+              "method": "All 256 bins against C23 for each prefix of random, constant, cycling and skewed byte streams from 0 to 4096",
+              "checked": 16388,
+              "mismatches": 0
+            },
+            "leaders": [
+              "core-671088640",
+              "core-536870976"
+            ],
+            "rounds": [
+              {
+                "new": [
+                  "core-0",
+                  "core-64",
+                  "core-134217728",
+                  "core-268435456",
+                  "core-536870912",
+                  "core-1073741823"
+                ],
+                "leaders": [
+                  "core-1073741823",
+                  "core-536870912"
+                ]
+              },
+              {
+                "new": [
+                  "core-536870911",
+                  "core-536870976",
+                  "core-671088640"
+                ],
+                "leaders": [
+                  "core-671088640",
+                  "core-1073741823"
+                ]
+              }
+            ],
+            "trials": [
+              {
+                "recipe": "core-671088640",
+                "implementation": "00c774fab7be8ef988bda6faf2b8442274d894d195bc331d404016b7da30730e",
+                "checks_passed": true,
+                "rules": [
+                  "unroll-histogram",
+                  "four-table-histogram"
+                ],
+                "measured": {
+                  "ns_per_element": 0.33906746,
+                  "compile_ms": 5.222213,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 381
+              },
+              {
+                "recipe": "core-536870976",
+                "implementation": "120b68f5432ee97bfa277b17cbfcdc855e871b924465c380a4e7c13f1a45ee6b",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "four-table-histogram"
+                ],
+                "measured": {
+                  "ns_per_element": 0.367988585,
+                  "compile_ms": 5.888668,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 328
+              },
+              {
+                "recipe": "core-536870912",
+                "implementation": "425934bbb16a034a17860c8cd414b6c2d993e9405e2b0eda57d669a69023f36d",
+                "checks_passed": true,
+                "rules": [
+                  "four-table-histogram"
+                ],
+                "measured": {
+                  "ns_per_element": 0.387733455,
+                  "compile_ms": 5.264545,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 333
+              },
+              {
+                "recipe": "core-1073741823",
+                "implementation": "5a4819b178115fd1b793fc2d6d3e11aab431bc29dd93719031e5afc1dd5b6cbe",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "unroll-histogram",
+                  "four-table-histogram"
+                ],
+                "measured": {
+                  "ns_per_element": 0.37037659,
+                  "compile_ms": 6.579339,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 376
+              },
+              {
+                "recipe": "core-0",
+                "implementation": "949bda78c6f6ed486af76d3e8c3fb1384e8336b5f54199aed7f7057f19a7a067",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 0.923387525,
+                  "compile_ms": 6.019758,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 146
+              },
+              {
+                "recipe": "core-134217728",
+                "implementation": "9bce989fc0087ac9ae0fec5270bc8f50b93ee29065fa4a8a9c287acafc14e3d0",
+                "checks_passed": true,
+                "rules": [
+                  "unroll-histogram"
+                ],
+                "measured": {
+                  "ns_per_element": 0.848020555,
+                  "compile_ms": 6.532922,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1572864
+                },
+                "code_bytes": 251
+              },
+              {
+                "recipe": "core-64",
+                "implementation": "cbddb14370d98fd08840f0a14d4fddf98a6012a8a4eaba1a1d9f61e757115422",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.91106224,
+                  "compile_ms": 4.911189,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 141
+              },
+              {
+                "recipe": "core-536870911",
+                "implementation": "e1d90e42918e4225dade9758311d291c473119e5ef7c2ed0bca34117def6ab60",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "unroll-histogram",
+                  "two-table-histogram"
+                ],
+                "measured": {
+                  "ns_per_element": 0.49361229,
+                  "compile_ms": 5.401497,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 342
+              },
+              {
+                "recipe": "core-268435456",
+                "implementation": "fea29e4c9e9f55db343bd4c12d04c7dffdd4af1d3ef4d873d395a978bcd9387c",
+                "checks_passed": true,
+                "rules": [
+                  "two-table-histogram"
+                ],
+                "measured": {
+                  "ns_per_element": 0.542726515,
+                  "compile_ms": 6.39208,
+                  "compile_peak_bytes": 4980736,
+                  "peak_bytes": 1441792
+                },
+                "code_bytes": 303
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

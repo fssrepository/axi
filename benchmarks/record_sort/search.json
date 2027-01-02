@@ -1,0 +1,6 @@
+{
+  "entry": "stable_sort",
+  "elements": 64,
+  "method": "C differential, bounds, permutation, payload and stable order, signed span and length boundary checks",
+  "checked": 3380
+}

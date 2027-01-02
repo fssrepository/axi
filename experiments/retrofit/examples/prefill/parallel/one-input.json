@@ -1,0 +1,26 @@
+{
+  "recipe": "reuse",
+  "snapshot_id": "d3dbb10908b87a9dca928c1546b152cfa3c54f3f418ad9041bb225b9742fa75d",
+  "case": 0,
+  "tokens": 45,
+  "original_ns": 3405219617,
+  "original_rows": 1080,
+  "skipped_rows": 936,
+  "setup_ns": 4521402269,
+  "lookup_ns": 2578697,
+  "sample_ns": [
+    2067309707,
+    1996693299,
+    5283670615,
+    5678865593,
+    4520263969,
+    3812279311,
+    4911726676,
+    4833647918,
+    4229706903,
+    5933901758
+  ],
+  "median_ns": 4676955943.5,
+  "activation_bytes": 3833856,
+  "exact": true
+}

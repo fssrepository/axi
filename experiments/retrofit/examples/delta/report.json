@@ -1,0 +1,49 @@
+{
+  "checkpoint": "2fc06364715b967f1860aea9cf38778875588b17",
+  "threads": 12,
+  "plan": {
+    "rule": "finite-bmm-zero/v1",
+    "graph_id": "88e3dc3bc0b777dae12c804b8d832ed433245a6b48e4c487f36d3f0a0aff8b9b",
+    "target": "cpu/torch-2.8.0+cpu/transformers-5.19.0",
+    "implementation": "f0930536267880a748b3e93a8bf8149fe2af073da0a5cffb203322d1e460165d",
+    "zero_ports": [
+      85,
+      95
+    ],
+    "dead_ports": [
+      65,
+      66,
+      67,
+      69,
+      70,
+      72,
+      73,
+      74,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ]
+  },
+  "removed_per_call": {
+    "aten.bmm.default": 2,
+    "aten.linalg_solve_triangular.default": 1
+  },
+  "distinct_sequences": 3,
+  "layers": 18,
+  "intermediate_elements": 442368,
+  "logits": 744960,
+  "mismatches": 0,
+  "route": "validation only",
+  "speedup": null
+}

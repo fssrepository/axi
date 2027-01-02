@@ -1,0 +1,53 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "graph_id": "a99fed9ba575a9084b8f8c9d2b0ea649b7f750e465ec93ad1031ace9823e6b86",
+      "target": "qwen3.5/cpu-bf16/eager/torch-2.8.0+cpu/transformers-5.19.0",
+      "scope": "13th Gen Intel(R) Core(TM) i5-1335U/6.8.0-149-generic/12threads/cpus-0,1,2,3,4,5,6,7,8,9,10,11/OMP_WAIT_POLICY=default/ns-per-accepted-greedy-step/4e467db67aeacbb4e23e987627725945b88cf2810e90732efdfd607d7ebc6158",
+      "baseline": "bb9c9fb85d1764d34bcb23eb26dc25188e0cff8135b8d9ba4894d17d9638bf3c",
+      "change": "Compare the first-block gate and its finite specialization on accepted inputs",
+      "trials": [
+        {
+          "recipe": "original",
+          "implementation": "bb9c9fb85d1764d34bcb23eb26dc25188e0cff8135b8d9ba4894d17d9638bf3c",
+          "checks_passed": true,
+          "validation": {
+            "method": "reference argmax",
+            "checked": 50,
+            "mismatches": 0
+          },
+          "measured": {
+            "ns_per_element": 1489637427.5
+          }
+        },
+        {
+          "recipe": "gate",
+          "implementation": "587c954c6288fdf76ceb8d2aadbca37b4c00d308a73ebe73ec1e84faaa0f477e",
+          "checks_passed": true,
+          "validation": {
+            "method": "greedy token and layer calls",
+            "checked": 50,
+            "mismatches": 0
+          },
+          "measured": {
+            "ns_per_element": 75382926.5
+          }
+        },
+        {
+          "recipe": "direct",
+          "implementation": "55f46d572b609c2d4a6401474636c2bddcf4c39282dea4083338d57e2ac54c93",
+          "checks_passed": true,
+          "validation": {
+            "method": "validated gate decisions and arithmetic",
+            "checked": 50,
+            "mismatches": 0
+          },
+          "measured": {
+            "ns_per_element": 4094.5
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "profiles": ["balanced", "sparse", "dense", "clustered", "mixed"],
+  "entry": "longest",
+  "elements": 1024,
+  "method": "C23 differential checks of all 12- and 16-element patterns, 64-element boundary crossings, ties and capacities",
+  "checked": 143364
+}

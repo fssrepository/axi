@@ -1,0 +1,65 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "scope": "i5-1335U/linux-6.8/powersave/abs_diff-u32-n1024-warm-v1",
+      "change": "Compare checked native recipes at n=1024",
+      "graph_id": "84620f5e8d0e9a813c4f9171a7be0dc63c07b7b64ad3a9d568baa9f961af6d17",
+      "target": "linux-x86_64-sysv-sse2/v1",
+      "trials": [
+        {
+          "recipe": "scalar",
+          "implementation": "2feadc31fe73328742469f1e531d4ad3a29120d1e73d1497d68f36f2e78c2fde",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.95473
+          },
+          "validation": {
+            "method": "map contract and timed batches checked against independent integer oracle",
+            "checked": 12,
+            "mismatches": 0
+          }
+        },
+        {
+          "recipe": "sse2-tail",
+          "implementation": "c59986656fc77a43fb47aa055575e4497ca3b870e76a0db21f81247d14999e0b",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.23662
+          },
+          "validation": {
+            "method": "map contract and timed batches checked against independent integer oracle",
+            "checked": 12,
+            "mismatches": 0
+          }
+        },
+        {
+          "recipe": "sse2-mask",
+          "implementation": "429076a6d7760b3459ac321fd8d7e40d3c820de8a537e3f5db810b705414973d",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.19852
+          },
+          "validation": {
+            "method": "map contract and timed batches checked against independent integer oracle",
+            "checked": 12,
+            "mismatches": 0
+          }
+        },
+        {
+          "recipe": "sse2-negate",
+          "implementation": "2d512444c2828192e9fe6967e9ae12a3f1a52c0fd1919efb47e3a672f776dac9",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.15015
+          },
+          "validation": {
+            "method": "map contract and timed batches checked against independent integer oracle",
+            "checked": 12,
+            "mismatches": 0
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,4 @@
 .research-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 6%; align-items: start }
-.research-layout > div > p { margin-bottom: 30px }
 details { border-top: 1px solid var(--line) }
 details:last-child { border-bottom: 1px solid var(--line) }
 summary { display: flex; align-items: center; padding: 21px 0; gap: 18px; font-size: 16px; font-weight: 500; line-height: 1.4; list-style: none; cursor: pointer }
@@ -32,4 +31,24 @@ details p { padding: 0 16px 21px 55px; font-size: 15px }
   details p { padding-left: 0 }
   .experiment { padding: 20px }
   .length button { min-width: 38px; padding-inline: 8px }
+}
+.retrofit { --tone: #b59aff; margin-bottom: 20px; font-size: 14px }
+.retrofit > .runs { margin: 0 0 14px }
+.retrofit p { padding: 0 }
+.research-layout > div { min-width: 0 }
+
+.plan h3 { font-size: 19px; line-height: 1.4; letter-spacing: -.025em; margin-bottom: 12px }
+.plan h3 a { display: inline-flex; gap: 8px; align-items: center }
+.plan h3 svg { color: var(--accent); flex: none }
+.plan h3 a:hover { color: var(--accent) }
+.plan + .plan { margin-top: 40px }
+.plan + .plan h3, .plan + .plan summary .mono { color: var(--muted) }
+.plan summary .mono { width: 43px; flex: none }
+.plan details > p { padding-left: 61px }
+.milestone { margin-bottom: 30px }
+.milestone h3 { margin: 10px 0 }
+.milestone .inline-link { margin-top: 12px }
+@media (max-width: 900px) {
+  .plan details > p { padding-left: 0 }
+  .plan h3 { font-size: 17px }
 }

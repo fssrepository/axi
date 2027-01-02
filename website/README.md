@@ -1,6 +1,6 @@
 # Axi website
 
-This directory contains the English concept site. Its Node dependencies and release process are independent of any future compiler, runtime or hardware project.
+This directory contains the English concept site. The build imports Axi and C sources and recorded results from this repository. It requires no Axi compiler or model.
 
 ## Local preview
 
@@ -15,19 +15,21 @@ Run `npm run build` to check TypeScript and create the static site in `dist/`. U
 
 ## Editing the concept
 
-Keep the [design guide](../guide/DESIGN.md) and [research plan](../guide/TODO.md) aligned with the examples shown on the site.
+Keep the [design guide](../guide/DESIGN.md), [language plan](../guide/TODO.md) and [independent research plan](../guide/TODO-RESEARCH.md) aligned with the examples shown on the site.
 
 | Part of the site | Source |
 |---|---|
 | Introduction and section order | `src/main.tsx` |
 | Navigation and repository links | `src/components/Navigation.tsx` |
-| Six components and their examples | `src/architecture/components.ts` |
-| Language examples and swap controls | `src/migration/` |
-| Research questions and the array example | `src/research/` |
+| Language, Proof, native code, AIM, Evolve and portability | `src/architecture/components.ts` and `src/architecture/Evidence.tsx` |
+| C23 port, threshold demo and language comparisons | `src/migration/` |
+| Roadmap, deferred research and the array example | `src/research/` |
 | Shared typography, layout and header | `src/styles/` |
 | Logo and illustrated computing stack | `public/` |
 
-The examples run locally in the browser. The migration panel displays hand-written code. It does not call a compiler.
+The migration panel reads the [C reference](../benchmarks/runs/c/runs.c) and [Axi program](../benchmarks/runs/axi/runs.axi) at build time. The threshold control illustrates the expected result in the browser. The addition examples are hand-written. The native panel shows example command output. None of these panels invokes a compiler.
+
+Evolve links each measurement to its benchmark. Keep the comparison data in `Evidence.tsx` aligned with those reports. The one-time search cost illustration is separate from the measurements. The roadmap links priorities 1–14 to the language plan and 15–18 to the independent research plan. The Qwen [dependency graph](../experiments/retrofit/examples/prefill/prefill.region.json) belongs to the deferred model experiments.
 
 ## Publishing
 

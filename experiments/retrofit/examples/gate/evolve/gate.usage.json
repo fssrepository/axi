@@ -1,0 +1,21 @@
+{
+  "snapshot_id": "192ad7dd0f9fe7dbcc4798febf8bb1e4887a5dbe949e3c4a9f04839623872e5a",
+  "reference": "original",
+  "elements_per_run": 1,
+  "runs": 1000,
+  "sessions": 1,
+  "overheads": {
+    "original": {
+      "once_ns": 0,
+      "per_session_ns": 0
+    },
+    "gate": {
+      "once_ns": 119012511817,
+      "per_session_ns": 188176894
+    },
+    "direct": {
+      "once_ns": 119012745462,
+      "per_session_ns": 188176894
+    }
+  }
+}

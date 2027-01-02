@@ -1,0 +1,70 @@
+{
+  "symbol": "greedy_step",
+  "target": "qwen3.5/cpu-bf16/eager/torch-2.8.0+cpu/transformers-5.19.0",
+  "graph": {
+    "contract": "text.greedy.one/v1",
+    "element": "token_id",
+    "length": "1",
+    "nodes": [
+      {
+        "op": "embedding",
+        "inputs": [
+          0,
+          1
+        ]
+      },
+      {
+        "op": "decoder.0",
+        "inputs": [
+          2,
+          1
+        ]
+      },
+      {
+        "op": "decoder.1..23",
+        "inputs": [
+          3,
+          1
+        ]
+      },
+      {
+        "op": "last_norm_and_vocab",
+        "inputs": [
+          4,
+          1
+        ]
+      },
+      {
+        "op": "argmax",
+        "inputs": [
+          5
+        ]
+      }
+    ]
+  },
+  "boundary": {
+    "reads": [
+      "token_ids[1,n]",
+      "Qwen3.5-0.8B@2fc06364715b967f1860aea9cf38778875588b17"
+    ],
+    "writes": [
+      "one greedy token ID"
+    ],
+    "assumes": [
+      "exclusive frozen session",
+      "no cache, sampling, scores or other consumers"
+    ],
+    "runtime": [
+      "CPU int64[1,4]",
+      "[0-4][+-][1-5]=",
+      "validated exit decision"
+    ],
+    "on_failure": "original greedy step"
+  },
+  "fallback": "original",
+  "implementations": {
+    "original": "bb9c9fb85d1764d34bcb23eb26dc25188e0cff8135b8d9ba4894d17d9638bf3c",
+    "gate": "587c954c6288fdf76ceb8d2aadbca37b4c00d308a73ebe73ec1e84faaa0f477e",
+    "direct": "55f46d572b609c2d4a6401474636c2bddcf4c39282dea4083338d57e2ac54c93"
+  }
+}

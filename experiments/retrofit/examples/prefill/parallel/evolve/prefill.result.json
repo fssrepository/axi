@@ -1,0 +1,214 @@
+{
+  "lookup_ns": 2661379,
+  "descriptor_sizes": {
+    "aim": {
+      "bytes": 8944,
+      "tokens": 3418
+    },
+    "query": {
+      "bytes": 796,
+      "tokens": 446
+    },
+    "impact": {
+      "bytes": 262,
+      "tokens": 141
+    }
+  },
+  "logits_sha256": "54704f9b95f76f262434a8d6a52792f17262174c7bdcc5dec4e70e8d22538479",
+  "checkpoint": "2fc06364715b967f1860aea9cf38778875588b17",
+  "guard": "75cc50bf67f1e4cdaaed27c1c691782c846de6f36ac6629a6e2ae6427a067dce",
+  "decision": {
+    "score": 105819738.81188118,
+    "graph_id": "cc72a7566923313cf906a0c7981218dfffab1d8eff567435edb9b607e2c9b8f3",
+    "target": "qwen3.5/cpu-bf16/eager/torch-2.8.0+cpu/transformers-5.19.0",
+    "recipe": "reuse",
+    "implementation": "ad1a301250691de7cc4b6d3870343262ee029685ee410d1a45839873bb869879",
+    "reason": "execution/v1 minimum eligible score",
+    "snapshot_id": "d3dbb10908b87a9dca928c1546b152cfa3c54f3f418ad9041bb225b9742fa75d",
+    "scope": "13th Gen Intel(R) Core(TM) i5-1335U/6.8.0-149-generic/12threads/cpus-0,1,2,3,4,5,6,7,8,9,10,11/ns-per-input-token/f2c5dc495a3e630d85dbb71e30c9152294d9288200b315bd6007a4200c7fa53f",
+    "measured": {
+      "ns_per_element": 105819738.81188118,
+      "compile_ms": null,
+      "peak_bytes": null,
+      "ai_tokens": null,
+      "peak_context_tokens": null
+    },
+    "validation": {
+      "method": "bitwise last logits",
+      "checked": 3,
+      "mismatches": 0
+    }
+  },
+  "prefix_tokens": 39,
+  "setup_ns": 4154025726,
+  "activation_bytes": 3833856,
+  "calibration": [
+    {
+      "tokens": 44,
+      "original_ns": 3738273043,
+      "chosen_ns": 3410271854,
+      "original_rows": 1056,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "tokens": 46,
+      "original_ns": 4145481823,
+      "chosen_ns": 3903422424,
+      "original_rows": 1104,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "tokens": 11,
+      "original_ns": 3315727469,
+      "chosen_ns": 3374099342,
+      "original_rows": 264,
+      "skipped_rows": 0,
+      "prefix_hit": false,
+      "exact": true
+    }
+  ],
+  "held_out": [
+    {
+      "case": 0,
+      "step": 0,
+      "tokens": 45,
+      "original_ns": 4385444293,
+      "chosen_ns": 4527565038,
+      "original_rows": 1080,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 0,
+      "step": 1,
+      "tokens": 46,
+      "original_ns": 4246545883,
+      "chosen_ns": 4274157091,
+      "original_rows": 1104,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 1,
+      "step": 0,
+      "tokens": 43,
+      "original_ns": 4002067407,
+      "chosen_ns": 3712019991,
+      "original_rows": 1032,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 1,
+      "step": 1,
+      "tokens": 44,
+      "original_ns": 3911034847,
+      "chosen_ns": 3729084925,
+      "original_rows": 1056,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 2,
+      "step": 0,
+      "tokens": 46,
+      "original_ns": 4170738065,
+      "chosen_ns": 4128680470,
+      "original_rows": 1104,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 2,
+      "step": 1,
+      "tokens": 47,
+      "original_ns": 4276309310,
+      "chosen_ns": 4192954386,
+      "original_rows": 1128,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 3,
+      "step": 0,
+      "tokens": 44,
+      "original_ns": 4372087137,
+      "chosen_ns": 3504915724,
+      "original_rows": 1056,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 3,
+      "step": 1,
+      "tokens": 45,
+      "original_ns": 4005910361,
+      "chosen_ns": 3583712866,
+      "original_rows": 1080,
+      "skipped_rows": 936,
+      "prefix_hit": true,
+      "exact": true
+    },
+    {
+      "case": 4,
+      "step": 0,
+      "tokens": 44,
+      "original_ns": 3970525636,
+      "chosen_ns": 4389665231,
+      "original_rows": 1056,
+      "skipped_rows": 0,
+      "prefix_hit": false,
+      "exact": true
+    },
+    {
+      "case": 4,
+      "step": 1,
+      "tokens": 45,
+      "original_ns": 4333052523,
+      "chosen_ns": 4495001574,
+      "original_rows": 1080,
+      "skipped_rows": 0,
+      "prefix_hit": false,
+      "exact": true
+    },
+    {
+      "case": 5,
+      "step": 0,
+      "tokens": 13,
+      "original_ns": 3240166557,
+      "chosen_ns": 3404240361,
+      "original_rows": 312,
+      "skipped_rows": 0,
+      "prefix_hit": false,
+      "exact": true
+    },
+    {
+      "case": 5,
+      "step": 1,
+      "tokens": 14,
+      "original_ns": 3526873205,
+      "chosen_ns": 3704774474,
+      "original_rows": 336,
+      "skipped_rows": 0,
+      "prefix_hit": false,
+      "exact": true
+    }
+  ],
+  "exact": true,
+  "skipped_rows": 7488,
+  "original_rows": 11424,
+  "original_ns": 48440755224,
+  "chosen_ns": 47646772131,
+  "median_paired_ratio": 0.9982090349267778
+}

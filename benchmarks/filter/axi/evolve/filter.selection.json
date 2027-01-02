@@ -1,0 +1,83 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "avx2": {
+      "scope": "i5-1335U/linux-6.8/powersave/filter-f32-n4096-gcc15-avx2-v2",
+      "target": "linux-x86_64-sysv-program-avx2/v1",
+      "graph_id": "f5ad84f1a75541f7ec0db5561d507bd45df48e520544073c6fcc0003db947e92",
+      "change": "Checked native candidates for 4096 elements",
+      "trials": [
+        {
+          "implementation": "0f520ccc4546b229e0819c7189561198a71e221fdad6fe0ffa01fb7b75a59f05",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.08934784000000001
+          },
+          "code_bytes": 1174,
+          "validation": {
+            "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+            "checked": 52872,
+            "mismatches": 0
+          },
+          "recipe": "core-10312"
+        },
+        {
+          "implementation": "41bdb28bffbc80f87103409514f88a7bd4c9cb6584e8538d710c309a04948c32",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.08959961
+          },
+          "code_bytes": 1177,
+          "validation": {
+            "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+            "checked": 52872,
+            "mismatches": 0
+          },
+          "recipe": "core-10304"
+        },
+        {
+          "implementation": "1f6bc591d579ae4945c811c8a0b41acb8cefeea0076b92fe931c2ddb48127129",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.11721802
+          },
+          "code_bytes": 1174,
+          "validation": {
+            "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+            "checked": 52872,
+            "mismatches": 0
+          },
+          "recipe": "core-10248"
+        },
+        {
+          "implementation": "144d73cd21ed526c40a95fd866ddf99091e1bc2a83f97c517d1785847d4607a4",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.266189575
+          },
+          "code_bytes": 1171,
+          "validation": {
+            "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+            "checked": 52872,
+            "mismatches": 0
+          },
+          "recipe": "core-8192"
+        },
+        {
+          "implementation": "a2247629099746f7481331f1713c7887dcd7bd6799de930ecffd4c232d3cff88",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 3.5591354400000004
+          },
+          "code_bytes": 126,
+          "validation": {
+            "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+            "checked": 52872,
+            "mismatches": 0
+          },
+          "recipe": "core-0"
+        }
+      ]
+    }
+  }
+}

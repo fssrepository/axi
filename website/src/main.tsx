@@ -16,11 +16,11 @@ function App() {
           <div className="wrap">
             <img className="stack" src="./stack.svg" fetchPriority="high" alt="" width="760" height="580" />
             <div className="intro">
-              <div className="overline"><i />AI-native computing research</div>
+              <div className="overline"><i />Systems language · Native compiler</div>
               <h1>Beyond faster inference.<br /><span>Toward less inference.</span></h1>
-              <p>Axi explores how AI can turn repeated work into verified operations that run across languages, hardware and neural networks.</p>
+              <p>Axi compiles typed programs to native Linux x86-64 code. Its compiler checks memory access, records what each function depends on and reuses optimizations found by Evolve.</p>
               <div className="actions">
-                <a className="button primary" href="#architecture">Explore architecture <ArrowDown /></a>
+                <a className="button primary" href="#architecture">Explore Axi <ArrowDown /></a>
                 <a className="button" href={repository + '/blob/master/guide/DESIGN.md'} target="_blank" rel="noreferrer"><BookOpen /> Design guide <ArrowUpRight /></a>
               </div>
             </div>
@@ -33,7 +33,7 @@ function App() {
       <footer>
         <div className="wrap">
           <Brand />
-          <span>Independent research project</span>
+          <span>Experimental systems language</span>
           <a href="#overview">Back to top <ArrowUp size={16} /></a>
         </div>
       </footer>

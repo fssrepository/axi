@@ -39,7 +39,7 @@ export function Navigation() {
         {open ? <X /> : <Menu />}
       </button>
       <nav id="sections" className={open ? 'open' : ''}>
-        {sections.map(name => <a key={name} href={'#' + name.toLowerCase()} aria-current={active === name ? 'location' : undefined}>{name}</a>)}
+        {sections.map(name => <a key={name} href={'#' + name.toLowerCase()} aria-current={active === name ? 'location' : undefined}>{name === 'Research' ? 'Roadmap' : name}</a>)}
       </nav>
       <a className="button github" href={repository} target="_blank" rel="noreferrer">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

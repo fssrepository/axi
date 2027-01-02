@@ -1,0 +1,672 @@
+{
+  "schema": "axi.evolve.info/v1",
+  "workloads": [
+    {
+      "scope": "local/filter-f32-n4096-v1",
+      "revision": "e20efa7898e07ed72646dfb73c7565dca8041567616d9066d22391ffbb66b7fe",
+      "targets": {
+        "linux-x86_64-sysv-program-avx2/v1": [
+          {
+            "processor": "13th Gen Intel(R) Core(TM) i5-1335U",
+            "environment": "d42057b719bce4836c544ded36ed2953d81e30297fc45498d13c90fc6aa6cb3c",
+            "build_key": "8f9309ea5a54d34d7e3ef77845e5f873493ea1d554b0d45c7968d57365977709",
+            "validation": {
+              "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+              "checked": 52872,
+              "mismatches": 0
+            },
+            "leaders": [
+              "core-4104",
+              "core-6144"
+            ],
+            "rounds": [
+              {
+                "new": [
+                  "core-0",
+                  "core-8",
+                  "core-64",
+                  "core-2048",
+                  "core-4096",
+                  "core-8192",
+                  "core-131071"
+                ],
+                "leaders": [
+                  "core-131071",
+                  "core-8192"
+                ]
+              },
+              {
+                "new": [
+                  "core-8200",
+                  "core-8256",
+                  "core-10240",
+                  "core-126975",
+                  "core-129023",
+                  "core-131007",
+                  "core-131063"
+                ],
+                "leaders": [
+                  "core-131071",
+                  "core-8192"
+                ]
+              },
+              {
+                "new": [
+                  "core-4104",
+                  "core-4160",
+                  "core-6144"
+                ],
+                "leaders": [
+                  "core-4160",
+                  "core-6144"
+                ]
+              }
+            ],
+            "trials": [
+              {
+                "recipe": "core-131007",
+                "implementation": "0682fda915f7101be0e4f75afe7d14a6123a37fb5624473b4cdd376af2259f13",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.540290835,
+                  "compile_ms": 7.167155,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 527
+              },
+              {
+                "recipe": "core-126975",
+                "implementation": "0f520ccc4546b229e0819c7189561198a71e221fdad6fe0ffa01fb7b75a59f05",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "mask-filter",
+                  "exact-fixed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.41192627,
+                  "compile_ms": 8.432429,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 1174
+              },
+              {
+                "recipe": "core-8192",
+                "implementation": "144d73cd21ed526c40a95fd866ddf99091e1bc2a83f97c517d1785847d4607a4",
+                "checks_passed": true,
+                "rules": [
+                  "exact-fixed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.25746155000000004,
+                  "compile_ms": 6.215219,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 1171
+              },
+              {
+                "recipe": "core-8256",
+                "implementation": "420c6584eec16c1d988a938b80ecaecb11bee26b4975347f29072eceb5aa6550",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "exact-fixed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.408226015,
+                  "compile_ms": 6.529997,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 1171
+              },
+              {
+                "recipe": "core-8200",
+                "implementation": "42f6f06f023528073698da2d451b5602f6f58692012373f9357355fff9cd4309",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "exact-fixed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.39469147,
+                  "compile_ms": 6.758331,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 1168
+              },
+              {
+                "recipe": "core-8",
+                "implementation": "7658681c096bad30385522a7a2cec4b6fc97e22bcc12ea077cf75335c88a049f",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load"
+                ],
+                "measured": {
+                  "ns_per_element": 4.94430542,
+                  "compile_ms": 7.080034,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 123
+              },
+              {
+                "recipe": "core-10240",
+                "implementation": "8136a3ab835b43558d1f5f65a0ff0cdf0f366038dbf50d10089f15fe8607a92a",
+                "checks_passed": true,
+                "rules": [
+                  "mask-filter",
+                  "exact-fixed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.411781315,
+                  "compile_ms": 5.521214,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 1177
+              },
+              {
+                "recipe": "core-4104",
+                "implementation": "9e1d7539ec91e475191cfa1cbeda5ae63acf7676275558a700461e599540acc7",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.1144104,
+                  "compile_ms": 6.296822,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 521
+              },
+              {
+                "recipe": "core-0",
+                "implementation": "a2247629099746f7481331f1713c7887dcd7bd6799de930ecffd4c232d3cff88",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 4.95677948,
+                  "compile_ms": 7.368786,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 126
+              },
+              {
+                "recipe": "core-131071",
+                "implementation": "a65f6ee913b783d0c73a7078816d09eb4f14ffbb6b0cedc5749a9748f2ee783e",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.333091735,
+                  "compile_ms": 5.112383,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 495
+              },
+              {
+                "recipe": "core-4160",
+                "implementation": "b6a0c1c8a34e41ecd08dc97ac0e6d6428158cb00701f05740260b120aa8058b0",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.12294769,
+                  "compile_ms": 7.270992,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 492
+              },
+              {
+                "recipe": "core-6144",
+                "implementation": "d6553c2f25eb57c1c266afa922855275dc5754ddb72311f06fb28762b4919427",
+                "checks_passed": true,
+                "rules": [
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.12276459,
+                  "compile_ms": 6.780713,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 530
+              },
+              {
+                "recipe": "core-4096",
+                "implementation": "da0a9db5a224652a1f05c9f432b9e7dfdbd81c8718c4681589e81d76e6c2df2e",
+                "checks_passed": true,
+                "rules": [
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.33371735,
+                  "compile_ms": 6.09506,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 524
+              },
+              {
+                "recipe": "core-2048",
+                "implementation": "e817fcdf70c175798fad9ee0b7afca819734d95b8c8d038d0d754741eb7e8984",
+                "checks_passed": true,
+                "rules": [
+                  "mask-filter"
+                ],
+                "measured": {
+                  "ns_per_element": 0.88485718,
+                  "compile_ms": 7.546937,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 132
+              },
+              {
+                "recipe": "core-129023",
+                "implementation": "e925a7c249df24ec7981c5d27305ad574ea176ecc1c7265e1cab3e5cdcb0e3da",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.520568845,
+                  "compile_ms": 6.141748,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 489
+              },
+              {
+                "recipe": "core-64",
+                "implementation": "ea6b0a350b38a19212e32c381db6fd0e5d2a0b92d35a9afc768d9c50c9cef910",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 5.3249969450000005,
+                  "compile_ms": 4.857934,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 116
+              },
+              {
+                "recipe": "core-131063",
+                "implementation": "f817a64f1fab0e7460fb4982c9efbff7fc4dad0297a31bf3549c69c33709c404",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.539100645,
+                  "compile_ms": 7.578205,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 498
+              }
+            ]
+          }
+        ],
+        "linux-x86_64-sysv-program/v1": [
+          {
+            "processor": "13th Gen Intel(R) Core(TM) i5-1335U",
+            "environment": "aa53d9d88cd7aba63338a19a6c0013d415a20dfbd997e70014c9cf60f34225e1",
+            "build_key": "8f9309ea5a54d34d7e3ef77845e5f873493ea1d554b0d45c7968d57365977709",
+            "validation": {
+              "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+              "checked": 52872,
+              "mismatches": 0
+            },
+            "leaders": [
+              "core-4160",
+              "core-6144"
+            ],
+            "rounds": [
+              {
+                "new": [
+                  "core-0",
+                  "core-8",
+                  "core-64",
+                  "core-2048",
+                  "core-4096",
+                  "core-131071"
+                ],
+                "leaders": [
+                  "core-4096",
+                  "core-2048"
+                ]
+              },
+              {
+                "new": [
+                  "core-2056",
+                  "core-2112",
+                  "core-4104",
+                  "core-4160",
+                  "core-6144"
+                ],
+                "leaders": [
+                  "core-6144",
+                  "core-4160"
+                ]
+              },
+              {
+                "new": [
+                  "core-4168",
+                  "core-6152",
+                  "core-6208"
+                ],
+                "leaders": [
+                  "core-6144",
+                  "core-4168"
+                ]
+              },
+              {
+                "new": [
+                  "core-72"
+                ],
+                "leaders": [
+                  "core-6144",
+                  "core-4168"
+                ]
+              },
+              {
+                "new": [
+                  "core-2120"
+                ],
+                "leaders": [
+                  "core-2056",
+                  "core-4104"
+                ]
+              }
+            ],
+            "trials": [
+              {
+                "recipe": "core-4168",
+                "implementation": "0cb1405ec6942b1633aa5643aa8a5abdbc2163cfe17ba5ac434780bff7c7894f",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.5107574500000001,
+                  "compile_ms": 6.976434,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 292
+              },
+              {
+                "recipe": "core-2112",
+                "implementation": "287d66c25ef3c74c225c8667edcfdd93e28427dab389d48b8c259fcf61866ef7",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "mask-filter"
+                ],
+                "measured": {
+                  "ns_per_element": 0.5133438100000001,
+                  "compile_ms": 6.910771,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 122
+              },
+              {
+                "recipe": "core-6144",
+                "implementation": "2b1013c5de47f3b7fb25cb4aa5329a1242ae07cbeeeda9574f7ce80de0217c63",
+                "checks_passed": true,
+                "rules": [
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.29412842,
+                  "compile_ms": 5.233842,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 311
+              },
+              {
+                "recipe": "core-4160",
+                "implementation": "430cc269d64a0dc364541c20e7e38991b93f75020fd47f534c8faa3d254ffb0d",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.29388427500000003,
+                  "compile_ms": 4.813867,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 295
+              },
+              {
+                "recipe": "core-6208",
+                "implementation": "5c128f2c24c182997b3baff46955ac4a4eb85d9a48aeb2a125f201235732c584",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.5113677999999999,
+                  "compile_ms": 5.875643,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 301
+              },
+              {
+                "recipe": "core-2056",
+                "implementation": "5d67360d0583f70f79279ffa627a1e6550b4784488b33c6771271a91a860689a",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "mask-filter"
+                ],
+                "measured": {
+                  "ns_per_element": 0.51433563,
+                  "compile_ms": 5.325145,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 129
+              },
+              {
+                "recipe": "core-8",
+                "implementation": "7658681c096bad30385522a7a2cec4b6fc97e22bcc12ea077cf75335c88a049f",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load"
+                ],
+                "measured": {
+                  "ns_per_element": 19.735336304999997,
+                  "compile_ms": 5.715187,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 123
+              },
+              {
+                "recipe": "core-4104",
+                "implementation": "78ecd65e4ea7e84d469d8bbe8ff2181ba76c7d9104fb889044922a9bf6230ee3",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.294075015,
+                  "compile_ms": 7.527898,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 302
+              },
+              {
+                "recipe": "core-0",
+                "implementation": "a2247629099746f7481331f1713c7887dcd7bd6799de930ecffd4c232d3cff88",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 15.67453766,
+                  "compile_ms": 7.616465,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 126
+              },
+              {
+                "recipe": "core-6152",
+                "implementation": "cca539aecf47f33c9da7e93d9e2b480c51601ac71512331617a06666a1ee0e8e",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.5108108499999999,
+                  "compile_ms": 6.34617,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 308
+              },
+              {
+                "recipe": "core-2120",
+                "implementation": "e038a4a8acaa5601d6af531dc95d86815a73781eb4263b209310d17dc031e727",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "mask-filter"
+                ],
+                "measured": {
+                  "ns_per_element": 0.500411985,
+                  "compile_ms": 8.210038,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 119
+              },
+              {
+                "recipe": "core-2048",
+                "implementation": "e817fcdf70c175798fad9ee0b7afca819734d95b8c8d038d0d754741eb7e8984",
+                "checks_passed": true,
+                "rules": [
+                  "mask-filter"
+                ],
+                "measured": {
+                  "ns_per_element": 1.65176392,
+                  "compile_ms": 5.776419,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 132
+              },
+              {
+                "recipe": "core-72",
+                "implementation": "e9b0f1598f43a6bed1eb25b73911a62dc9e2fd252630e71c29a5a1d91aa1133a",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 3.9182968149999997,
+                  "compile_ms": 7.75557,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 113
+              },
+              {
+                "recipe": "core-64",
+                "implementation": "ea6b0a350b38a19212e32c381db6fd0e5d2a0b92d35a9afc768d9c50c9cef910",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 19.006042479999998,
+                  "compile_ms": 5.79404,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 116
+              },
+              {
+                "recipe": "core-4096",
+                "implementation": "f52cd5b93f9610140c2363b333b0fcce9f7fdfe7b23eccab59497a06daae61f1",
+                "checks_passed": true,
+                "rules": [
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.545051575,
+                  "compile_ms": 4.9656,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 305
+              },
+              {
+                "recipe": "core-131071",
+                "implementation": "fb86dd46f645c734419c2b4fb0c4cde00956cd3a68dd3be76633d18a6967774c",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "mask-filter",
+                  "exact-packed-sum"
+                ],
+                "measured": {
+                  "ns_per_element": 0.5415420550000001,
+                  "compile_ms": 6.39499,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 1703936
+                },
+                "code_bytes": 298
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

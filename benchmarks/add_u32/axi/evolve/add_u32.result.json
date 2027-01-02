@@ -1,0 +1,46 @@
+{
+  "schema": "axi.evolve.info/v1",
+  "workloads": [
+    {
+      "scope": "local/add_u32-n1024-warm-v1",
+      "revision": "8c1897ca50ecba14703f218cc88e076212ea122610caae7a3d612e1b9559da92",
+      "targets": {
+        "linux-x86_64-sysv-sse2/v1": [
+          {
+            "processor": "13th Gen Intel(R) Core(TM) i5-1335U",
+            "environment": "ef2659f49778f6e5716b345751ba931168a96e4fee19a87bbeb6e708694078b1",
+            "build_key": null,
+            "validation": {
+              "method": "C contract and timed batches against independent oracle",
+              "checked": 12,
+              "mismatches": 0
+            },
+            "leaders": [
+              "sse2-tail",
+              "scalar"
+            ],
+            "rounds": [],
+            "trials": [
+              {
+                "recipe": "sse2-tail",
+                "implementation": "136f98c7a3f40e4fa12e28e79769cee62ef55bb56f3c766725a413ea68286462",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 0.06432
+                }
+              },
+              {
+                "recipe": "scalar",
+                "implementation": "ce1a13b8bc9337ba151f27ef1e0b1c686e5cc3499d47b47a683b6a52f5d3479c",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 0.30326
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

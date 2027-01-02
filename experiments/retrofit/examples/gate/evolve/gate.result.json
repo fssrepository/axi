@@ -1,0 +1,111 @@
+{
+  "checkpoint": "2fc06364715b967f1860aea9cf38778875588b17",
+  "threads": 12,
+  "native_graph": "d9aa57aa7d6f8b88333cf5e8a643da18a84a83b1e77780245942f2a3b69e23a5",
+  "native_implementation": "136f98c7a3f40e4fa12e28e79769cee62ef55bb56f3c766725a413ea68286462",
+  "gate": {
+    "channel": 490,
+    "direction": -1,
+    "threshold": 0.014404296875
+  },
+  "discovery": {
+    "+": {
+      "left": 0,
+      "right": 3,
+      "xor.bits": 7,
+      "add.wrap": 9
+    },
+    "-": {
+      "left": 1,
+      "right": 4,
+      "xor.bits": 4,
+      "add.wrap": 2
+    }
+  },
+  "operator": "+",
+  "train": 18,
+  "checked": 50,
+  "exits": 25,
+  "held_out_exits": 16,
+  "fallback_controls": 3,
+  "skipped_layers_per_exit": 23,
+  "mismatches": 0,
+  "build_ns": 188176894,
+  "fit_ns": 26456381222,
+  "validation_ns": 92556130595,
+  "samples_ns": {
+    "original": [
+      1516145375,
+      1450275061,
+      1660248885,
+      1465749279,
+      2624602660,
+      1439967287,
+      1484834640,
+      1425029463,
+      1494440215,
+      1775215262
+    ],
+    "gate": [
+      81278642,
+      74141151,
+      83770336,
+      78540553,
+      77770680,
+      73328502,
+      74860112,
+      74678050,
+      72142324,
+      75905741
+    ],
+    "direct": [
+      5208,
+      4621,
+      4380,
+      4107,
+      3986,
+      4225,
+      4082,
+      3897,
+      4033,
+      4077
+    ]
+  },
+  "median_ns": {
+    "original": 1489637427.5,
+    "gate": 75382926.5,
+    "direct": 4094.5
+  },
+  "specialize_ns": 233645,
+  "decision": {
+    "projected": {
+      "runs": 1000,
+      "sessions": 1,
+      "run_ns": 4094.5,
+      "fixed_ns": 119200922356,
+      "total_ns": 119205016856,
+      "saved_ns": 1370432410644,
+      "first_profitable_run_at_fixed_session_count": 81
+    },
+    "score": 119205016856,
+    "graph_id": "a99fed9ba575a9084b8f8c9d2b0ea649b7f750e465ec93ad1031ace9823e6b86",
+    "target": "qwen3.5/cpu-bf16/eager/torch-2.8.0+cpu/transformers-5.19.0",
+    "recipe": "direct",
+    "implementation": "55f46d572b609c2d4a6401474636c2bddcf4c39282dea4083338d57e2ac54c93",
+    "reason": "lifetime-ns/v1 minimum eligible score",
+    "snapshot_id": "31a934867db38c36b1c537596db365ba619cd35e3a7d52fd8c4e89a0e8703c71",
+    "scope": "13th Gen Intel(R) Core(TM) i5-1335U/6.8.0-149-generic/12threads/cpus-0,1,2,3,4,5,6,7,8,9,10,11/OMP_WAIT_POLICY=default/ns-per-accepted-greedy-step/4e467db67aeacbb4e23e987627725945b88cf2810e90732efdfd607d7ebc6158",
+    "measured": {
+      "ns_per_element": 4094.5,
+      "compile_ms": null,
+      "peak_bytes": null,
+      "ai_tokens": null,
+      "peak_context_tokens": null
+    },
+    "validation": {
+      "method": "validated gate decisions and arithmetic",
+      "checked": 50,
+      "mismatches": 0
+    }
+  }
+}

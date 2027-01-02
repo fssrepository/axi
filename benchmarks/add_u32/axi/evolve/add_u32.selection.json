@@ -1,0 +1,31 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "scope": "i5-1335U/linux-6.8/powersave/add_u32-n1024-warm-v1",
+      "change": "First checked x86-64 scalar and eight-element batches at n=1024",
+      "trials": [
+        {
+          "recipe": "scalar",
+          "implementation": "ce1a13b8bc9337ba151f27ef1e0b1c686e5cc3499d47b47a683b6a52f5d3479c",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.28836,
+            "compile_ms": 5.50034
+          }
+        },
+        {
+          "recipe": "sse2-tail",
+          "implementation": "136f98c7a3f40e4fa12e28e79769cee62ef55bb56f3c766725a413ea68286462",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.06185,
+            "compile_ms": 6.83543
+          }
+        }
+      ],
+      "graph_id": "d9aa57aa7d6f8b88333cf5e8a643da18a84a83b1e77780245942f2a3b69e23a5",
+      "target": "linux-x86_64-sysv-sse2/v1"
+    }
+  }
+}

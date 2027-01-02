@@ -1,0 +1,6 @@
+{
+  "entry": "line_index",
+  "elements": 8192,
+  "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+  "checked": 6565
+}

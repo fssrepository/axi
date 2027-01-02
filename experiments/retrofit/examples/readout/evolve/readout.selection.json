@@ -1,0 +1,53 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "graph_id": "89ca0a0b0f6e96d4725df7660da53972706a1ef9acca64df96aa9426f1f26c64",
+      "target": "qwen3.5/cpu-bf16/eager/torch-2.8.0+cpu/transformers-5.19.0",
+      "scope": "13th Gen Intel(R) Core(TM) i5-1335U/6.8.0-149-generic/12threads/cpus-0,1,2,3,4,5,6,7,8,9,10,11/ns-per-request/cf54fb91d0c46724ab76cfdb1cfb51ad2962387625ea44510e1ac40736af852b",
+      "baseline": "03d20ffc424a725c4190ee8e6e9030e8b328b642b90b1643f56f57147ff28e0a",
+      "change": "Compare decoder reuse for one exact request",
+      "trials": [
+        {
+          "recipe": "original",
+          "implementation": "03d20ffc424a725c4190ee8e6e9030e8b328b642b90b1643f56f57147ff28e0a",
+          "checks_passed": true,
+          "validation": {
+            "method": "finite logits",
+            "checked": 248320,
+            "mismatches": 0
+          },
+          "measured": {
+            "ns_per_element": 3416348101
+          }
+        },
+        {
+          "recipe": "readout",
+          "implementation": "f90431f482d5ab691f7c902fa05631f17573fae6642813ce3f1b45f0c21a3f9e",
+          "checks_passed": true,
+          "validation": {
+            "method": "bitwise logits",
+            "checked": 2483200,
+            "mismatches": 0
+          },
+          "measured": {
+            "ns_per_element": 23578232.5
+          }
+        },
+        {
+          "recipe": "split",
+          "implementation": "b61ca0b0187099e602ae82dce44ebf4045ee0c65f20ab749c0ff810c9d9e106f",
+          "checks_passed": false,
+          "validation": {
+            "method": "bitwise logits",
+            "checked": 248320,
+            "mismatches": 209867
+          },
+          "measured": {
+            "ns_per_element": 2504319016
+          }
+        }
+      ]
+    }
+  }
+}

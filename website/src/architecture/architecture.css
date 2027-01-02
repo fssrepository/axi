@@ -50,3 +50,41 @@ button[aria-pressed=true] .corner, .components button:hover .corner { color: var
   .flow > div { flex-direction: column; align-items: start }
   .flow svg { transform: rotate(90deg) }
 }
+
+.evidence { min-width: 0; font-size: 14px }
+.evidence label { display: grid; gap: 8px; color: var(--tone); font-weight: 500 }
+.evidence select { width: 100%; min-width: 0; padding: 8px; background: var(--surface); color: white; border: 1px solid #39374c; border-radius: 7px }
+.runs { margin-top: 16px; display: flex; align-items: center; flex-wrap: wrap; gap: 6px }
+.runs span { margin-right: 8px; color: var(--muted) }
+.runs button { padding: 6px 12px; min-width: 40px; border-radius: 6px; border: 1px solid #39374c }
+.runs button:hover, .runs button[aria-pressed=true] { border-color: var(--tone); background: #422f49 }
+.consumers, .scores { display: flex; align-items: center; gap: 10px; margin: 16px 0 }
+.scores { flex-wrap: wrap }
+.consumers div { display: grid; gap: 6px }
+.evidence code { font-size: 13px; overflow-wrap: anywhere; border-radius: 6px; padding: 5px 9px; background: #1d1b2b; border: 1px solid #343443 }
+.evidence .winner, .consumers > code { color: var(--tone); border-color: var(--tone) }
+.consumers svg { color: var(--tone); flex: none }
+@media (max-width: 480px) {
+  .consumers { gap: 6px }
+  .evidence code { padding: 4px; font-size: 11px }
+}
+
+.evidence p + p { margin-top: 10px }
+.evidence pre {
+  padding: 14px; margin: 14px 0 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  color: #cec3f5; font-size: clamp(11px, 1vw, 14px); line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+.evidence pre { max-height: 340px; overflow-y: auto }
+.timings { margin: 20px 0 }
+.timings > div { display: grid; grid-template-columns: 1fr auto; gap: 8px; margin-bottom: 15px; font-size: 13px }
+.timings i { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: #827c9d }
+.timings > div:nth-child(2) i { background: var(--tone) }
+.timings > div:nth-child(3) i { background: #82aeff }
+.evidence summary { color: var(--tone); cursor: pointer }
+
+#component-detail .inline-link { margin-top: 20px; color: var(--tone) }
+#component-detail .inline-link:hover { color: white }
+.evidence pre + p { margin-top: 12px }
+.evidence .terminal { margin-bottom: 14px; white-space: pre-wrap }
+.evidence .terminal span { color: var(--tone) }

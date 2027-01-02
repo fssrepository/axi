@@ -1,0 +1,125 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "graph_id": "97945d77e524f588e106007e80f15319e02a5ed4d3080b28d18560b52ae1da0d",
+      "target": "linux-x86_64-sysv-program/v1",
+      "scope": "local/file-count-1MiB-v1",
+      "change": "Checked native candidates for 1048576 elements",
+      "trials": [
+        {
+          "code_bytes": 943,
+          "recipe": "core-524872",
+          "implementation": "7581840d4bc4eada9ade774a4c955a8280db0dc099d7819281c18e17ed523b7e",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.049569845,
+            "compile_ms": 5.706993,
+            "peak_bytes": 2359296,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Linux file open and read errors, all lengths from 0 to 128, nine block boundaries, C23 and independent LF counts for 1 MiB",
+            "checked": 144,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 966,
+          "recipe": "core-786992",
+          "implementation": "f1171e0f3301bc6a3a659aafadbca706f0df2876ca98117b09e9f9fb4b30bbdb",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.049855825,
+            "compile_ms": 5.527828,
+            "peak_bytes": 2359296,
+            "compile_peak_bytes": 5373952,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Linux file open and read errors, all lengths from 0 to 128, nine block boundaries, C23 and independent LF counts for 1 MiB",
+            "checked": 144,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 914,
+          "recipe": "core-524912",
+          "implementation": "9bf54a9979580a22a47b97b0205255d6311c330730ddb35d2a7a0a2690ee0a26",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.050015925,
+            "compile_ms": 5.565703,
+            "peak_bytes": 2359296,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Linux file open and read errors, all lengths from 0 to 128, nine block boundaries, C23 and independent LF counts for 1 MiB",
+            "checked": 144,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 924,
+          "recipe": "core-524848",
+          "implementation": "2d1ad947719d867ece702e03be5bbcd7e15812812beb59976b3fd2d8482bf270",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.049797535000000004,
+            "compile_ms": 5.818267,
+            "peak_bytes": 2490368,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Linux file open and read errors, all lengths from 0 to 128, nine block boundaries, C23 and independent LF counts for 1 MiB",
+            "checked": 144,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 900,
+          "recipe": "core-0",
+          "implementation": "d09a516b56f43b94b0146024ca6393495259d7258095d46efcf2f7b415faf81b",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.11728525000000001,
+            "compile_ms": 8.721863,
+            "peak_bytes": 2490368,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Linux file open and read errors, all lengths from 0 to 128, nine block boundaries, C23 and independent LF counts for 1 MiB",
+            "checked": 144,
+            "mismatches": 0
+          }
+        }
+      ],
+      "profile": {
+        "id": "machine/v1",
+        "reference": "core-0",
+        "weights": {
+          "ns_per_element": 0.8,
+          "compile_ms": 0.1,
+          "peak_bytes": 0.05,
+          "compile_peak_bytes": 0.05,
+          "ai_tokens": null,
+          "peak_context_tokens": null
+        }
+      },
+      "history": {
+        "path": "axi/evolve/count.result.json",
+        "profile_sha256": "aa8b5b287ef20d105e78da845da9d1e481e703c041f6780ceb2055cf68417abd",
+        "trials": 128
+      }
+    }
+  }
+}

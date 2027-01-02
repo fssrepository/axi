@@ -1,0 +1,40 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "graph_id": "cc72a7566923313cf906a0c7981218dfffab1d8eff567435edb9b607e2c9b8f3",
+      "target": "qwen3.5/cpu-bf16/eager/torch-2.8.0+cpu/transformers-5.19.0",
+      "scope": "13th Gen Intel(R) Core(TM) i5-1335U/6.8.0-149-generic/12threads/cpus-0,1,2,3,4,5,6,7,8,9,10,11/ns-per-input-token/f2c5dc495a3e630d85dbb71e30c9152294d9288200b315bd6007a4200c7fa53f",
+      "baseline": "03d20ffc424a725c4190ee8e6e9030e8b328b642b90b1643f56f57147ff28e0a",
+      "change": "Compare original and guarded MLP reuse on calibration inputs",
+      "trials": [
+        {
+          "recipe": "original",
+          "implementation": "03d20ffc424a725c4190ee8e6e9030e8b328b642b90b1643f56f57147ff28e0a",
+          "checks_passed": true,
+          "validation": {
+            "method": "finite last logits",
+            "checked": 3,
+            "mismatches": 0
+          },
+          "measured": {
+            "ns_per_element": 110885963.71287128
+          }
+        },
+        {
+          "recipe": "reuse",
+          "implementation": "ad1a301250691de7cc4b6d3870343262ee029685ee410d1a45839873bb869879",
+          "checks_passed": true,
+          "validation": {
+            "method": "bitwise last logits",
+            "checked": 3,
+            "mismatches": 0
+          },
+          "measured": {
+            "ns_per_element": 105819738.81188118
+          }
+        }
+      ]
+    }
+  }
+}

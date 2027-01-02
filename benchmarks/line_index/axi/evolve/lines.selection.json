@@ -1,0 +1,235 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "graph_id": "82abc2e3f424aee03c4a1d6c95d963d53f26af2e9a9bb22d472ea43c8e450d79",
+      "target": "linux-x86_64-sysv-program/v1",
+      "scope": "local/line-index-n8192-v1",
+      "change": "Checked native candidates for 8192 elements",
+      "trials": [
+        {
+          "code_bytes": 837,
+          "recipe": "core-131071",
+          "implementation": "5cd3874a3d359db5b5249d4fb11120552c3ffaf725a6e36cf38bd8319133718e",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.06643581,
+            "compile_ms": 8.8817,
+            "peak_bytes": 1703936,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 981,
+          "recipe": "core-81936",
+          "implementation": "534f01d16f5fa0ca3211e1d8f7eb56115865743825b416f9ad2c6c031915a95a",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.088398935,
+            "compile_ms": 7.978078,
+            "peak_bytes": 1703936,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 877,
+          "recipe": "core-131039",
+          "implementation": "4c9ee5cf684161bca2b373fdfa49e7fff87b08258dcdef7e6d6414fda2d75240",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.08758831,
+            "compile_ms": 8.813643,
+            "peak_bytes": 1835008,
+            "compile_peak_bytes": 5505024,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 867,
+          "recipe": "core-131063",
+          "implementation": "8f90085cccc7649bdf044871d55c93ebfdae4868c29d6bd283d94e8cd8d7beda",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.087130545,
+            "compile_ms": 9.21111,
+            "peak_bytes": 1835008,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 720,
+          "recipe": "core-0",
+          "implementation": "580d680a02a803ffb2963b902ca2b9439f885dababe749adfea103ab1d0ea05d",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.65507889,
+            "compile_ms": 6.992167,
+            "peak_bytes": 1703936,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        }
+      ],
+      "profile": {
+        "id": "machine/v1",
+        "reference": "core-0",
+        "weights": {
+          "ns_per_element": 0.8,
+          "compile_ms": 0.1,
+          "peak_bytes": 0.05,
+          "compile_peak_bytes": 0.05,
+          "ai_tokens": null,
+          "peak_context_tokens": null
+        }
+      }
+    },
+    "avx2": {
+      "graph_id": "82abc2e3f424aee03c4a1d6c95d963d53f26af2e9a9bb22d472ea43c8e450d79",
+      "target": "linux-x86_64-sysv-program-avx2/v1",
+      "scope": "local/line-index-n8192-v1",
+      "change": "Checked native candidates for 8192 elements",
+      "trials": [
+        {
+          "code_bytes": 829,
+          "recipe": "core-130783",
+          "implementation": "c3700fb1efe88f1924234fdbe978b6d290043c8756fe30a6fc88de17c68c3b20",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.08076859,
+            "compile_ms": 8.377145,
+            "peak_bytes": 1835008,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 811,
+          "recipe": "core-98047",
+          "implementation": "8a2064a45a97a6fa5158fec89e71a3a67a6dbab7220c38002f8c3420b3c4cab0",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.085784915,
+            "compile_ms": 8.980125,
+            "peak_bytes": 1835008,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 809,
+          "recipe": "core-130751",
+          "implementation": "d71a42c3026940dfb8ba88e5c0d25f66e8ffb72af918edbb17d44926f8252144",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.08576392999999999,
+            "compile_ms": 8.999331,
+            "peak_bytes": 1835008,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 795,
+          "recipe": "core-130303",
+          "implementation": "d471407e68d1f982baa2b99a3d6390e3751e9fb0e7b9adbce28db31e1a47fa91",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.081438065,
+            "compile_ms": 9.344186,
+            "peak_bytes": 1835008,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 720,
+          "recipe": "core-0",
+          "implementation": "580d680a02a803ffb2963b902ca2b9439f885dababe749adfea103ab1d0ea05d",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.65364361,
+            "compile_ms": 4.630343,
+            "peak_bytes": 1835008,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "Independent line starts, empty and invalid text, growth, capacity failures and output sentinels",
+            "checked": 6565,
+            "mismatches": 0
+          }
+        }
+      ],
+      "profile": {
+        "id": "machine/v1",
+        "reference": "core-0",
+        "weights": {
+          "ns_per_element": 0.8,
+          "compile_ms": 0.1,
+          "peak_bytes": 0.05,
+          "compile_peak_bytes": 0.05,
+          "ai_tokens": null,
+          "peak_context_tokens": null
+        }
+      }
+    }
+  }
+}

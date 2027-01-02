@@ -1,0 +1,159 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "avx2": {
+      "graph_id": "fe937e7094a0a361d6fbc529235e185f83ec09c78a4c89f0e3f97b6d23466386",
+      "target": "linux-x86_64-sysv-program-avx2/v1",
+      "scope": "local/runs-i32-mixed-n1024-v5",
+      "change": "Finalist 3 beat every C control on two five-profile replays",
+      "trials": [
+        {
+          "control_ratios": {
+            "balanced": 0.9483026027088589,
+            "clustered": 0.9885939662754173,
+            "dense": 0.8431629625664537,
+            "mixed": 0.9650991715639833,
+            "sparse": 0.9896953713702324
+          },
+          "code_bytes": 592,
+          "recipe": "core-88029649698816",
+          "implementation": "331fa7556d824324c40ded516741e116059730b1861773079444eda561ccdf07",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.05831317999999999,
+            "compile_ms": 5.70121,
+            "peak_bytes": 1572864,
+            "compile_peak_bytes": 5373952,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 differential checks of all 12- and 16-element patterns, 64-element boundary crossings, ties and capacities",
+            "checked": 143364,
+            "mismatches": 0
+          }
+        },
+        {
+          "control_ratios": {
+            "balanced": 120.96774471058491,
+            "clustered": 47.29417484193416,
+            "dense": 54.998921253091744,
+            "mixed": 69.36537418103305,
+            "sparse": 64.37239637245601
+          },
+          "code_bytes": 515,
+          "recipe": "core-0",
+          "implementation": "4acfced69d35e57d5468b87022f47b2d00231f0a27f71f8d822051359ad15fbd",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 4.162366865999999,
+            "compile_ms": 6.924213,
+            "peak_bytes": 1572864,
+            "compile_peak_bytes": 5373952,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 differential checks of all 12- and 16-element patterns, 64-element boundary crossings, ties and capacities",
+            "checked": 143364,
+            "mismatches": 0
+          }
+        }
+      ],
+      "profile": {
+        "id": "machine/v2",
+        "reference": "core-0",
+        "weights": {
+          "ns_per_element": 0.8,
+          "compile_ms": 0.1,
+          "peak_bytes": 0.05,
+          "compile_peak_bytes": 0.05,
+          "ai_tokens": null,
+          "peak_context_tokens": null
+        }
+      },
+      "history": {
+        "path": "axi/evolve/runs.result.json",
+        "profile_sha256": "1debe5915efc6fd2077ecf2146b499b27a1d2575556028dcb68cc06320f85461",
+        "trials": 246
+      }
+    },
+    "x86-64": {
+      "graph_id": "fe937e7094a0a361d6fbc529235e185f83ec09c78a4c89f0e3f97b6d23466386",
+      "target": "linux-x86_64-sysv-program/v1",
+      "scope": "local/runs-i32-mixed-n1024-v5",
+      "change": "Finalist 6 beat every C control on two five-profile replays",
+      "trials": [
+        {
+          "control_ratios": {
+            "balanced": 0.9395970096990023,
+            "clustered": 0.92254963256712,
+            "dense": 0.829363660689534,
+            "mixed": 0.8929075253440618,
+            "sparse": 0.889768684137299
+          },
+          "code_bytes": 780,
+          "recipe": "core-62740882260000-runs-1.2.6.12.24.32",
+          "implementation": "bc0be05b14c37fe6e03127262cec9fd6ce83f9415e693dd447a7a034303eec05",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 0.062126731000000004,
+            "compile_ms": 5.825998,
+            "peak_bytes": 1572864,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 differential checks of all 12- and 16-element patterns, 64-element boundary crossings, ties and capacities",
+            "checked": 143364,
+            "mismatches": 0
+          }
+        },
+        {
+          "control_ratios": {
+            "balanced": 101.95073897446225,
+            "clustered": 37.73556530330865,
+            "dense": 48.99153502993461,
+            "mixed": 58.16280818609834,
+            "sparse": 50.42336952264663
+          },
+          "code_bytes": 515,
+          "recipe": "core-0",
+          "implementation": "4acfced69d35e57d5468b87022f47b2d00231f0a27f71f8d822051359ad15fbd",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 4.454719161,
+            "compile_ms": 6.812437,
+            "peak_bytes": 1572864,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 differential checks of all 12- and 16-element patterns, 64-element boundary crossings, ties and capacities",
+            "checked": 143364,
+            "mismatches": 0
+          }
+        }
+      ],
+      "profile": {
+        "id": "machine/v2",
+        "reference": "core-0",
+        "weights": {
+          "ns_per_element": 0.8,
+          "compile_ms": 0.1,
+          "peak_bytes": 0.05,
+          "compile_peak_bytes": 0.05,
+          "ai_tokens": null,
+          "peak_context_tokens": null
+        }
+      },
+      "history": {
+        "path": "axi/evolve/runs.result.json",
+        "profile_sha256": "852620827f1913c449e278c1023c3d93322c3298c4ff20fa3a0e9ea0b7458fd5",
+        "trials": 322
+      }
+    }
+  }
+}

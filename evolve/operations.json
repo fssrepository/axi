@@ -1,0 +1,43 @@
+{
+  "schema": "axi.evolve.operations/v1",
+  "operations": [
+    {
+      "operation": "first-longest-ge-i32/v1",
+      "target": "linux-x86_64-sysv-program-avx2/v1",
+      "rules": [
+        "paired-runs",
+        "defer-limit-runs",
+        "direct-run-output",
+        "leaf-runs"
+      ],
+      "source_graph": "fe937e7094a0a361d6fbc529235e185f83ec09c78a4c89f0e3f97b6d23466386",
+      "source_recipe": "core-88029649698816",
+      "source_scope": "local/runs-i32-mixed-n1024-v5"
+    },
+    {
+      "operation": "first-longest-ge-i32/v1",
+      "target": "linux-x86_64-sysv-program/v1",
+      "rules": [
+        "runs-1.2.6.12.24.32",
+        "align-runs",
+        "branch-prefix-runs",
+        "defer-limit-runs",
+        "compact-scan-runs",
+        "direct-run-output"
+      ],
+      "source_graph": "fe937e7094a0a361d6fbc529235e185f83ec09c78a4c89f0e3f97b6d23466386",
+      "source_recipe": "core-62740882260000-runs-1.2.6.12.24.32",
+      "source_scope": "local/runs-i32-mixed-n1024-v5"
+    },
+    {
+      "operation": "stable-ascending-i32/record16/v1",
+      "target": "linux-x86_64-sysv-program/v1",
+      "rules": [
+        "paired-window-sort"
+      ],
+      "source_graph": "6126e9f6fd7edb2b9585552f4890494425da951a2167084a20ef30a6a6d3ae7b",
+      "source_recipe": "core-8589934583",
+      "source_scope": "local/record-sort-n64-v4"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema": "axi.evolve.selection/v1",
+  "targets": {
+    "x86-64": {
+      "graph_id": "0cfbab6ad4c8c5b7fbeb4dc0a8ce33ca096fc09ab0e74c837ed90f96e561991f",
+      "target": "linux-x86_64-sysv-program/v1",
+      "scope": "local/ledger-i32-n1024-v1",
+      "change": "Checked native candidates for 1024 elements",
+      "trials": [
+        {
+          "code_bytes": 187,
+          "recipe": "core-96",
+          "implementation": "72558b771d651529f21339a3f90cc2914bd40998290e55d6488065042a61de20",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 5.7653656,
+            "compile_ms": 5.450591,
+            "peak_bytes": 1310720,
+            "compile_peak_bytes": 5242880,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 ledger totals, input order and callback counts with two update functions on all lengths from 0 to 1024",
+            "checked": 2050,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 207,
+          "recipe": "core-131200",
+          "implementation": "8660587e8cfacdb0f71a7a197dc030efd4d45011bf4f7812a185c95b50f2e5e7",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 5.57522583,
+            "compile_ms": 7.500476,
+            "peak_bytes": 1310720,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 ledger totals, input order and callback counts with two update functions on all lengths from 0 to 1024",
+            "checked": 2050,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 194,
+          "recipe": "core-131232",
+          "implementation": "ff5f6550f2f02e86441f8b31929169849ffe82941080af481dc5bb5c86293e31",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 5.5918884250000005,
+            "compile_ms": 7.35329,
+            "peak_bytes": 1310720,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 ledger totals, input order and callback counts with two update functions on all lengths from 0 to 1024",
+            "checked": 2050,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 187,
+          "recipe": "core-131168",
+          "implementation": "46090c40def5be4b6c97eb255a6107264861bfd26b6cb61139515dd85ff5ae8f",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 5.534805295,
+            "compile_ms": 8.023545,
+            "peak_bytes": 1310720,
+            "compile_peak_bytes": 5373952,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 ledger totals, input order and callback counts with two update functions on all lengths from 0 to 1024",
+            "checked": 2050,
+            "mismatches": 0
+          }
+        },
+        {
+          "code_bytes": 210,
+          "recipe": "core-0",
+          "implementation": "2ea687d91ed88e79c541993475f5aea8f45ab9709444163bb64dc7d9095d145c",
+          "checks_passed": true,
+          "measured": {
+            "ns_per_element": 5.765838625000001,
+            "compile_ms": 8.065651,
+            "peak_bytes": 1310720,
+            "compile_peak_bytes": 5111808,
+            "ai_tokens": null,
+            "peak_context_tokens": null
+          },
+          "validation": {
+            "method": "C23 ledger totals, input order and callback counts with two update functions on all lengths from 0 to 1024",
+            "checked": 2050,
+            "mismatches": 0
+          }
+        }
+      ],
+      "profile": {
+        "id": "machine/v2",
+        "reference": "core-0",
+        "weights": {
+          "ns_per_element": 0.8,
+          "compile_ms": 0.1,
+          "peak_bytes": 0.05,
+          "compile_peak_bytes": 0.05,
+          "ai_tokens": null,
+          "peak_context_tokens": null
+        }
+      },
+      "history": {
+        "path": "axi/evolve/ledger.result.json",
+        "profile_sha256": "f5051a35db32378af8d014869ae7b65b0e33179b19f87d91d7351d5b363bf351",
+        "trials": 43
+      }
+    }
+  }
+}

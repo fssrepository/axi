@@ -1,0 +1,6 @@
+{
+  "entry": "histogram",
+  "elements": 4096,
+  "method": "All 256 bins against C23 for each prefix of random, constant, cycling and skewed byte streams from 0 to 4096",
+  "checked": 16388
+}

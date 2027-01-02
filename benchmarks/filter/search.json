@@ -1,0 +1,6 @@
+{
+  "entry": "above",
+  "elements": 4096,
+  "method": "C23 binary64 bit comparison, rounding, guarded exponent bounds and special values",
+  "checked": 52872
+}

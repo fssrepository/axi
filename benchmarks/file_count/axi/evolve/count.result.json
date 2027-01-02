@@ -1,0 +1,3558 @@
+{
+  "schema": "axi.evolve.info/v1",
+  "workloads": [
+    {
+      "scope": "local/file-count-1MiB-v1",
+      "revision": "585f4e76169280b0b1238ecedcfa166e8bc7dbaa17f6a06eb0168182dbda1c0d",
+      "targets": {
+        "linux-x86_64-sysv-program/v1": [
+          {
+            "processor": "13th Gen Intel(R) Core(TM) i5-1335U",
+            "environment": "ef2659f49778f6e5716b345751ba931168a96e4fee19a87bbeb6e708694078b1",
+            "build_key": "ea1580b71bc3e32f242b34ea0ff93c0118faa467e9d29e452439c749295dd5ce",
+            "validation": {
+              "method": "Linux file open and read errors, all lengths from 0 to 128, six block boundaries, C23 and independent LF counts for 1 MiB",
+              "checked": 141,
+              "mismatches": 0
+            },
+            "leaders": [
+              "core-523703",
+              "core-524199"
+            ],
+            "rounds": [
+              {
+                "new": [
+                  "core-0",
+                  "core-8",
+                  "core-16",
+                  "core-32",
+                  "core-64",
+                  "core-512",
+                  "core-262144",
+                  "core-524287"
+                ],
+                "leaders": [
+                  "core-524287",
+                  "core-512"
+                ]
+              },
+              {
+                "new": [
+                  "core-520",
+                  "core-528",
+                  "core-544",
+                  "core-576",
+                  "core-262143",
+                  "core-262656",
+                  "core-523775",
+                  "core-524223",
+                  "core-524255",
+                  "core-524271",
+                  "core-524279"
+                ],
+                "leaders": [
+                  "core-524223",
+                  "core-524279"
+                ]
+              },
+              {
+                "new": [
+                  "core-262079",
+                  "core-262135",
+                  "core-523711",
+                  "core-523767",
+                  "core-524191",
+                  "core-524207",
+                  "core-524215",
+                  "core-524247",
+                  "core-524263"
+                ],
+                "leaders": [
+                  "core-524215",
+                  "core-524263"
+                ]
+              },
+              {
+                "new": [
+                  "core-262071",
+                  "core-262119",
+                  "core-523703",
+                  "core-523751",
+                  "core-524183",
+                  "core-524199",
+                  "core-524231"
+                ],
+                "leaders": [
+                  "core-523703",
+                  "core-524199"
+                ]
+              },
+              {
+                "new": [
+                  "core-261559",
+                  "core-523671",
+                  "core-523687"
+                ],
+                "leaders": [
+                  "core-523703",
+                  "core-524199"
+                ]
+              }
+            ],
+            "trials": [
+              {
+                "recipe": "core-262079",
+                "implementation": "037307d71662653caf49fabc13df29c58b1d122ea172860fe800b5e0b3d53f90",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.07298326499999999,
+                  "compile_ms": 8.565107,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 761
+              },
+              {
+                "recipe": "core-524263",
+                "implementation": "0fc1f4c927c9975526fcb39218899610c2b705c763f9a92cc1315f43fd4f1d2f",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052518785,
+                  "compile_ms": 9.264966,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 834
+              },
+              {
+                "recipe": "core-520",
+                "implementation": "10c6fb837e47ca29794f1e18ce5b693ddd4a6307c1ae6ab8b8ab5ac2d02f68a8",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.12886143,
+                  "compile_ms": 7.758738,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 849
+              },
+              {
+                "recipe": "core-32",
+                "implementation": "14af5580857ee64774f3f1f26072e54124d58cb30d722f253a63f074f50eece2",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch"
+                ],
+                "measured": {
+                  "ns_per_element": 0.08929932,
+                  "compile_ms": 7.898586,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 837
+              },
+              {
+                "recipe": "core-576",
+                "implementation": "19fd108e229edf789a82e1205b42a83fa4a47c9eabe8ffb0db2bdec347453fad",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.11757791000000001,
+                  "compile_ms": 8.904416,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 855
+              },
+              {
+                "recipe": "core-0",
+                "implementation": "2a53758d9dbe577c108f1279bc60575fe3e1e57ff8caf620cfe3e03447ace43d",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 0.08402485,
+                  "compile_ms": 8.437904,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 897
+              },
+              {
+                "recipe": "core-524191",
+                "implementation": "342a7898dfe2342ee006a8ad29c5a620baf19a4f9f6db74f7d1bed85e73d1ea3",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.07605695500000001,
+                  "compile_ms": 10.503762,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 863
+              },
+              {
+                "recipe": "core-544",
+                "implementation": "34b9790b3bbb261270922fa8490f65e904f9c5d3a574a50f1af12475ef2a9804",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.061392545,
+                  "compile_ms": 7.894917,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 825
+              },
+              {
+                "recipe": "core-524215",
+                "implementation": "38328e207701c66b0114ed27c4962331be7a9d019d8c0336efbfe52739b4e15e",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052253364999999996,
+                  "compile_ms": 8.798244,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 839
+              },
+              {
+                "recipe": "core-512",
+                "implementation": "3c81dbdf3d657e4d1fe4f0b3e10393af7fdc7724003621cf15860eb05f1dc441",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06186807,
+                  "compile_ms": 7.611592,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 885
+              },
+              {
+                "recipe": "core-16",
+                "implementation": "41363e936098a0185538a578a02dd085514e54e221ccc9d23cdde9b611bb2403",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand"
+                ],
+                "measured": {
+                  "ns_per_element": 0.122715055,
+                  "compile_ms": 7.812079,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 872
+              },
+              {
+                "recipe": "core-524183",
+                "implementation": "43182c15678cb7d6cfe4e5fcdbae4887c1cc77355a18e1c138eadf1ae7ced467",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05164391,
+                  "compile_ms": 10.194705,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 902
+              },
+              {
+                "recipe": "core-262144",
+                "implementation": "48df56774f6987bfc3c3b1e06692cfe5ffc9d060a7c74006cdacf212487f80d8",
+                "checks_passed": true,
+                "rules": [
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.07784759999999999,
+                  "compile_ms": 7.180713,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 939
+              },
+              {
+                "recipe": "core-523687",
+                "implementation": "4974c26625dbd0f8819df27195251418a933b9c2a7ff5f037adeb785c1f8a29a",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05053413,
+                  "compile_ms": 9.413193,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 879
+              },
+              {
+                "recipe": "core-524255",
+                "implementation": "562bcdf710db90a92c5797b6bc882ed02eaf34bbe8d06c09ff78d2f33d6f1a8a",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05581772,
+                  "compile_ms": 10.138076,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 853
+              },
+              {
+                "recipe": "core-8",
+                "implementation": "5a1dc445cebe17e41017bc8c012071f0b3c0df2dc09d4137d6c3fa2977346e4a",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0627805,
+                  "compile_ms": 8.049634,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 861
+              },
+              {
+                "recipe": "core-262119",
+                "implementation": "654dbb0a680ee16ea94fffabf0bcba1b4e29fe6b6df9f217e4cb981f3ffdab07",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.10653311,
+                  "compile_ms": 9.786074,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 792
+              },
+              {
+                "recipe": "core-524231",
+                "implementation": "6cf5b4fef674c5304967600835905670455be3bc60487b176d550b5385622e0a",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.047058105,
+                  "compile_ms": 9.220954,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 897
+              },
+              {
+                "recipe": "core-262071",
+                "implementation": "70b5d41118eefa8983c7c0dc2193381dffa9432f08c0cc0ec1dafa3e91a94fb9",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.11683874999999999,
+                  "compile_ms": 8.752122,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 797
+              },
+              {
+                "recipe": "core-524207",
+                "implementation": "72257cd9cd64ae87902c0eec7924e7a3d70524ecf7553d98995bbef978627ca7",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052015485,
+                  "compile_ms": 9.660122,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 828
+              },
+              {
+                "recipe": "core-523703",
+                "implementation": "84a0e50b7d91ee359ae89473896f2646ce04db8456edb46ed017d27b28968b6a",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04846871,
+                  "compile_ms": 7.551605,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 851
+              },
+              {
+                "recipe": "core-262656",
+                "implementation": "8a0f8435d829938c7ab393259ceee46c240866e27d20cd0f84e4f645f859de43",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.089704455,
+                  "compile_ms": 9.086138,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 927
+              },
+              {
+                "recipe": "core-262135",
+                "implementation": "8cc973d815b96c492492045a092656a9c344d166c1265faa00f090927fa0c6da",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06847107499999999,
+                  "compile_ms": 8.782,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 787
+              },
+              {
+                "recipe": "core-262143",
+                "implementation": "94e23c6f1ffc874529b35cf5f2a5d982c46faa3a474e2e56717eb7bb463062cf",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06647432,
+                  "compile_ms": 9.040869,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 751
+              },
+              {
+                "recipe": "core-261559",
+                "implementation": "95a81be33685d414c71227733586000b79b07d9ac2f49dda3600bc6b84409b0b",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch"
+                ],
+                "measured": {
+                  "ns_per_element": 0.07170534,
+                  "compile_ms": 9.063937,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 809
+              },
+              {
+                "recipe": "core-528",
+                "implementation": "961befbbf5004972c3489aaf9db35d1d5337afcfd56fb5f8b56f1a6ab33c4456",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06290519,
+                  "compile_ms": 7.832982,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 860
+              },
+              {
+                "recipe": "core-524223",
+                "implementation": "98089e361aaae7484c1e587e4ba202f0e8409bf956e3ad24123bb7c0c7d88772",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.054651025000000006,
+                  "compile_ms": 8.008206,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 803
+              },
+              {
+                "recipe": "core-523671",
+                "implementation": "981bc9c44a1bc6473341effbca91ecc24801bc1781eec7db2c2e1e68826c0b9f",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05221921,
+                  "compile_ms": 10.195342,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 914
+              },
+              {
+                "recipe": "core-524247",
+                "implementation": "9c640b42e726df1ddee0f4d6e9357fa75abc33cbba3949247f8ea0f661676b1f",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.053136644999999996,
+                  "compile_ms": 8.977204,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 892
+              },
+              {
+                "recipe": "core-523775",
+                "implementation": "b8a103fcf8fab610820cbf23e2e8a21d29d8592cc30ea6cbd47e440a4729ea50",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.053916275,
+                  "compile_ms": 9.792989,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 805
+              },
+              {
+                "recipe": "core-524199",
+                "implementation": "bc2dc993a279d2ffb6ffbfaa46dc9e831b53e4d109430a080e613fbef369022b",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.046887695,
+                  "compile_ms": 9.383659,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 867
+              },
+              {
+                "recipe": "core-523711",
+                "implementation": "c26e5326742d0384a32772fd59f5320c4f95d5dd1d2eae78a3683d427afbbd2a",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.09654712500000001,
+                  "compile_ms": 9.46557,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 815
+              },
+              {
+                "recipe": "core-524271",
+                "implementation": "c26f1ba23f45dd05097fa39b691eea6471066d4081c21255b46d952933cccf1c",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.10080147,
+                  "compile_ms": 10.045576,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 798
+              },
+              {
+                "recipe": "core-524287",
+                "implementation": "c39ac80af16f17146487ea0b926ac619d3771d7bbb45567dedaa445a882435a3",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05646831,
+                  "compile_ms": 9.74994,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 793
+              },
+              {
+                "recipe": "core-523751",
+                "implementation": "c5928f8aefaa1c96702102e5a6ed846ea2b7cdd69551db841bff7106fdebff1d",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.061110855000000006,
+                  "compile_ms": 9.653918,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 846
+              },
+              {
+                "recipe": "core-523767",
+                "implementation": "c6d691e2f804e3aada8ed42cc1da5660b52d3b39b523f506c18d12bee544160b",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.091853205,
+                  "compile_ms": 9.731915,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 841
+              },
+              {
+                "recipe": "core-524279",
+                "implementation": "e548c9cd47823123694fcebce34b8dd4ab4bee1f3a56dc9febc5bf698361812b",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05263102,
+                  "compile_ms": 9.708506,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 829
+              },
+              {
+                "recipe": "core-64",
+                "implementation": "ec31d61f2db9152f89013f3fa93dbfe30487a21ccc5b785a04ca3aac718dc628",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06316888500000001,
+                  "compile_ms": 9.162005,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 867
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope": "local/file-count-1MiB-v1",
+      "revision": "3ea1e12c5ef595e615be2dd40d4d70cfa4196c0e0d7a0d7685b133ff6a203af1",
+      "targets": {
+        "linux-x86_64-sysv-program/v1": [
+          {
+            "processor": "13th Gen Intel(R) Core(TM) i5-1335U",
+            "environment": "ef2659f49778f6e5716b345751ba931168a96e4fee19a87bbeb6e708694078b1",
+            "build_key": "efb1f3c278090edb33798dd6f2d41647d88d090ede52fd4ac00df7b9bb7217f9",
+            "validation": {
+              "method": "Linux file open and read errors, all lengths from 0 to 128, six block boundaries, C23 and independent LF counts for 1 MiB",
+              "checked": 141,
+              "mismatches": 0
+            },
+            "leaders": [
+              "core-524304",
+              "core-524288"
+            ],
+            "rounds": [
+              {
+                "new": [
+                  "core-0",
+                  "core-8",
+                  "core-16",
+                  "core-32",
+                  "core-64",
+                  "core-512",
+                  "core-262144",
+                  "core-524288",
+                  "core-1048575"
+                ],
+                "leaders": [
+                  "core-524288",
+                  "core-262144"
+                ]
+              },
+              {
+                "new": [
+                  "core-262152",
+                  "core-262160",
+                  "core-262176",
+                  "core-262208",
+                  "core-262656",
+                  "core-524296",
+                  "core-524304",
+                  "core-524320",
+                  "core-524352",
+                  "core-524800",
+                  "core-786432"
+                ],
+                "leaders": [
+                  "core-524304",
+                  "core-524288"
+                ]
+              },
+              {
+                "new": [
+                  "core-524312",
+                  "core-524336",
+                  "core-524368",
+                  "core-524816",
+                  "core-786448"
+                ],
+                "leaders": [
+                  "core-524304",
+                  "core-524288"
+                ]
+              }
+            ],
+            "trials": [
+              {
+                "recipe": "core-16",
+                "implementation": "134846688c1f369c8266678a9f31158481e0de8f2f66d8dcf8e6398c2529f6f7",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand"
+                ],
+                "measured": {
+                  "ns_per_element": 0.063732505,
+                  "compile_ms": 8.142546,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 875
+              },
+              {
+                "recipe": "core-524296",
+                "implementation": "17234d072b9698276f315837edd94627dd67bd8894863c73cdfc1318e457dc02",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.047354755,
+                  "compile_ms": 8.52816,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 988
+              },
+              {
+                "recipe": "core-262656",
+                "implementation": "1799d85f0b64ac3cf0e9f823767be5d46b92234a53058832e471bf7f8d93cd91",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05011994,
+                  "compile_ms": 10.552045,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 930
+              },
+              {
+                "recipe": "core-262144",
+                "implementation": "194316b5bd71f490fbd4a6ad3a749aa977c75592640a903ba2797cdc7adafbe3",
+                "checks_passed": true,
+                "rules": [
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04772538,
+                  "compile_ms": 10.296222,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 942
+              },
+              {
+                "recipe": "core-524800",
+                "implementation": "2c635cf5a40230b53e6f660d8381659353db086d05fa5339ae44c01299c89e4d",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04773629,
+                  "compile_ms": 8.528687,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 1012
+              },
+              {
+                "recipe": "core-32",
+                "implementation": "3bd3b52b02427c53e13cc8c6215428348592436750c34cefb7b983bbfa690084",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06668668999999999,
+                  "compile_ms": 8.005082,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 840
+              },
+              {
+                "recipe": "core-524320",
+                "implementation": "454404f4ccee946cd0a188ea9695a36257b97052741ec066a4b27d6649a70fa8",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.047575475,
+                  "compile_ms": 8.311906,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 964
+              },
+              {
+                "recipe": "core-786432",
+                "implementation": "4b2f0b41d20f539b5d8bf7b8467566cffc71445ff08a9c0e70010b957d8f0d4d",
+                "checks_passed": true,
+                "rules": [
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04740888,
+                  "compile_ms": 7.794152,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1066
+              },
+              {
+                "recipe": "core-524368",
+                "implementation": "4d424caff9fb0d9b9f0ba2f910f45e53d4650573b07cf06848c072973b0818bd",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050358415000000004,
+                  "compile_ms": 5.298585,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 989
+              },
+              {
+                "recipe": "core-524312",
+                "implementation": "501acc0d4c5c751df4b84d138a8f6b35eab6b6fa2d6591914d4b95a775a457cd",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050795080000000006,
+                  "compile_ms": 8.11967,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 963
+              },
+              {
+                "recipe": "core-262208",
+                "implementation": "5041ee6aca61b4a5a44009aec73df51c5331ea7bf3288ab0914247d890169de4",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051641285,
+                  "compile_ms": 8.708199,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 912
+              },
+              {
+                "recipe": "core-64",
+                "implementation": "58d3c0720a6fac91490c75cf7384392f5d89b91824e45d3277d731247f5256c3",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.065931795,
+                  "compile_ms": 8.277491,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 870
+              },
+              {
+                "recipe": "core-524352",
+                "implementation": "594dd1fca19bbe68a469da6bdb7789415939dfa771f8926a37399e6f374eab1d",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.046212795,
+                  "compile_ms": 9.001138,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 994
+              },
+              {
+                "recipe": "core-524288",
+                "implementation": "6ab757cd7e0642c5b10aa93e3bed0bc5838f6fdd56cacc32cc147a5a52c01043",
+                "checks_passed": true,
+                "rules": [
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.047405125,
+                  "compile_ms": 7.502729,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1024
+              },
+              {
+                "recipe": "core-262152",
+                "implementation": "7112dc79df6ed88c1cd8a58866b9cfaf4f6388c7154a86358e7688ecb8d58684",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05127126,
+                  "compile_ms": 7.205848,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 906
+              },
+              {
+                "recipe": "core-786448",
+                "implementation": "7d075c757208d17791446dcb2587300edfdd5e7034171c754ebee3933e68d551",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.091867565,
+                  "compile_ms": 7.289281,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 1041
+              },
+              {
+                "recipe": "core-524304",
+                "implementation": "91693bd71a36055f37e4e52e8748adb12fe83734e7a1302187338fced7fc539f",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.046215595,
+                  "compile_ms": 8.322712,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 999
+              },
+              {
+                "recipe": "core-1048575",
+                "implementation": "9b5f4cda26a02bf1d381854aa3e3ae73a08757f437ede412c06157b185e06f2d",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04815471,
+                  "compile_ms": 11.802877,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 920
+              },
+              {
+                "recipe": "core-524816",
+                "implementation": "a077b7ce7d5d3cb3beb21b4ed3713312ed1e736547d4fc6010a225dec97bdfef",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049755455000000004,
+                  "compile_ms": 5.976328,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 987
+              },
+              {
+                "recipe": "core-512",
+                "implementation": "b1d7c41ac84f0cfd44b4fda8f33c33128570022e79c1f1596454d08a840508c4",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06607008,
+                  "compile_ms": 8.634568,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 888
+              },
+              {
+                "recipe": "core-0",
+                "implementation": "d09a516b56f43b94b0146024ca6393495259d7258095d46efcf2f7b415faf81b",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 0.0633567,
+                  "compile_ms": 7.930342,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 900
+              },
+              {
+                "recipe": "core-262160",
+                "implementation": "da22eadc485ac023341e20aab7567794656dd8ba77a4c03c1c783b9fecb7f98a",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0606727,
+                  "compile_ms": 8.094387,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 917
+              },
+              {
+                "recipe": "core-8",
+                "implementation": "e7ec9b82ffb982c52890635f8bd9e0a71cb172b67d23cb3bd355a39d96712482",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06580168,
+                  "compile_ms": 7.828575,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 864
+              },
+              {
+                "recipe": "core-262176",
+                "implementation": "e80e36eb5cde89aa1fd9a05d0687c89fd98f3108513800aab9e64f52e8f38d11",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051360130000000004,
+                  "compile_ms": 8.476519,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 882
+              },
+              {
+                "recipe": "core-524336",
+                "implementation": "eb2a9294d55823e1c8871ef150a05a435d70a14eef18f7514f3d8d6cdc568a34",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05026996,
+                  "compile_ms": 5.500278,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 936
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "scope": "local/file-count-1MiB-v1",
+      "revision": "fa0c54a464b519d0612948cf817c4d1b425e3ed2cfce4d98dd3473c8f61380e4",
+      "targets": {
+        "linux-x86_64-sysv-program/v1": [
+          {
+            "processor": "13th Gen Intel(R) Core(TM) i5-1335U",
+            "environment": "ef2659f49778f6e5716b345751ba931168a96e4fee19a87bbeb6e708694078b1",
+            "build_key": "8f9309ea5a54d34d7e3ef77845e5f873493ea1d554b0d45c7968d57365977709",
+            "validation": {
+              "method": "Linux file open and read errors, all lengths from 0 to 128, nine block boundaries, C23 and independent LF counts for 1 MiB",
+              "checked": 144,
+              "mismatches": 0
+            },
+            "leaders": [
+              "core-524328",
+              "core-262144"
+            ],
+            "rounds": [
+              {
+                "new": [
+                  "core-0",
+                  "core-8",
+                  "core-16",
+                  "core-32",
+                  "core-64",
+                  "core-512",
+                  "core-262144",
+                  "core-524288",
+                  "core-1048575"
+                ],
+                "leaders": [
+                  "core-524288",
+                  "core-262144"
+                ]
+              },
+              {
+                "new": [
+                  "core-262152",
+                  "core-262160",
+                  "core-262176",
+                  "core-262208",
+                  "core-262656",
+                  "core-524296",
+                  "core-524304",
+                  "core-524320",
+                  "core-524352",
+                  "core-524800",
+                  "core-786432"
+                ],
+                "leaders": [
+                  "core-524304",
+                  "core-524320"
+                ]
+              },
+              {
+                "new": [
+                  "core-524312",
+                  "core-524328",
+                  "core-524336",
+                  "core-524368",
+                  "core-524384",
+                  "core-524816",
+                  "core-524832",
+                  "core-786448",
+                  "core-786464"
+                ],
+                "leaders": [
+                  "core-524304",
+                  "core-524320"
+                ]
+              },
+              {
+                "new": [
+                  "core-40",
+                  "core-524344",
+                  "core-524392",
+                  "core-524840",
+                  "core-786472"
+                ],
+                "leaders": [
+                  "core-262144",
+                  "core-524328"
+                ]
+              }
+            ],
+            "trials": [
+              {
+                "recipe": "core-262760",
+                "implementation": "0544d5cf4882ca5bca4b2549769c86d6516618c458553843e75dddbde378a366",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05175054,
+                  "compile_ms": 10.290943,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 801
+              },
+              {
+                "recipe": "core-786440",
+                "implementation": "057dc3d915e32c6e3c493c6bb87cfb6a653763a6bc17658c11d347105925376b",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04981828,
+                  "compile_ms": 10.096488,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1030
+              },
+              {
+                "recipe": "core-524904",
+                "implementation": "0ba002bcfe5704988b722d221ea658c06a2a8670784f798a60370546e69381e8",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04977679,
+                  "compile_ms": 10.205494,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 883
+              },
+              {
+                "recipe": "core-536",
+                "implementation": "0e16a5b9c6dfca34a175615337c42fbce6dd2b4f807f9b6e10cbc61268024754",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06788796,
+                  "compile_ms": 9.484636,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 824
+              },
+              {
+                "recipe": "core-786472",
+                "implementation": "0e91de4d67de9188e6b87cd5eda3c1761ec5b734f8c837aca14d9042df510974",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.096104445,
+                  "compile_ms": 10.558539,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 967
+              },
+              {
+                "recipe": "core-632",
+                "implementation": "12f44df0641be83b82c428b434b887043804ece671c242199d20cd0c53aac8e8",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06690335,
+                  "compile_ms": 10.796046,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 754
+              },
+              {
+                "recipe": "core-16",
+                "implementation": "134846688c1f369c8266678a9f31158481e0de8f2f66d8dcf8e6398c2529f6f7",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand"
+                ],
+                "measured": {
+                  "ns_per_element": 0.07893008,
+                  "compile_ms": 10.276242,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 875
+              },
+              {
+                "recipe": "core-544",
+                "implementation": "150cc409c9388d25c5dbccfee63eb4713dc0870d371b9d943e99ebd78d9b1608",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06736964000000001,
+                  "compile_ms": 6.83845,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 828
+              },
+              {
+                "recipe": "core-524296",
+                "implementation": "17234d072b9698276f315837edd94627dd67bd8894863c73cdfc1318e457dc02",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04805052,
+                  "compile_ms": 10.164281,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 988
+              },
+              {
+                "recipe": "core-262656",
+                "implementation": "1799d85f0b64ac3cf0e9f823767be5d46b92234a53058832e471bf7f8d93cd91",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051066815,
+                  "compile_ms": 11.185271,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 930
+              },
+              {
+                "recipe": "core-262144",
+                "implementation": "194316b5bd71f490fbd4a6ad3a749aa977c75592640a903ba2797cdc7adafbe3",
+                "checks_passed": true,
+                "rules": [
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04797584,
+                  "compile_ms": 10.343264,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2228224
+                },
+                "code_bytes": 942
+              },
+              {
+                "recipe": "core-608",
+                "implementation": "1a5a41eef6b210bf71156c489ff8fe35e56d8a5292db0f67c8e68194d11c1637",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.068835975,
+                  "compile_ms": 9.920953,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 795
+              },
+              {
+                "recipe": "core-786984",
+                "implementation": "1b6fb983b687345eefd5d470a64b3f131b2686071cee9f8636726b866637835e",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050553145,
+                  "compile_ms": 10.652375,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 955
+              },
+              {
+                "recipe": "core-787040",
+                "implementation": "1f06c58a2fe19f04a92be6111692ba9e0c98e87a5ff92666e7e2c389af2aacbb",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.08689803,
+                  "compile_ms": 11.365156,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 961
+              },
+              {
+                "recipe": "core-524800",
+                "implementation": "2c635cf5a40230b53e6f660d8381659353db086d05fa5339ae44c01299c89e4d",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049084785,
+                  "compile_ms": 9.595079,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1012
+              },
+              {
+                "recipe": "core-524848",
+                "implementation": "2d1ad947719d867ece702e03be5bbcd7e15812812beb59976b3fd2d8482bf270",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049797535000000004,
+                  "compile_ms": 11.156874,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 924
+              },
+              {
+                "recipe": "core-262720",
+                "implementation": "313a4a8ba3c95b80f330082fea8d7d3ce12f7eefd626263070d5682d98b8ce6a",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0531112,
+                  "compile_ms": 9.931452,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 900
+              },
+              {
+                "recipe": "core-24",
+                "implementation": "35782fbaf013710c10454dbed5d18965fb2b3947d44d2918bbf6fbb2cd050f98",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand"
+                ],
+                "measured": {
+                  "ns_per_element": 0.072927535,
+                  "compile_ms": 8.693446,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 839
+              },
+              {
+                "recipe": "core-72",
+                "implementation": "35889023fb6d36237c62bbd52d1cc346e0a5be427d1d8203c114bc380974aa2f",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.067991195,
+                  "compile_ms": 10.683625,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 834
+              },
+              {
+                "recipe": "core-524824",
+                "implementation": "379e2b06b02c5711cfe19b8063c549a2ad34f21eb51afcd68d251fb97a19f7fa",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050339285,
+                  "compile_ms": 10.847481,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 948
+              },
+              {
+                "recipe": "core-524896",
+                "implementation": "386ea5973920fb719661e82b3246fe7e1b6b08e887df88ac6ca83374dcb52fe9",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05141532,
+                  "compile_ms": 9.117412,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 919
+              },
+              {
+                "recipe": "core-787032",
+                "implementation": "39081324a82e58640cb67992f2b1e93b2ca0c095d254be841165dd4b5e0ce793",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05473137,
+                  "compile_ms": 16.04825,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 980
+              },
+              {
+                "recipe": "core-32",
+                "implementation": "3bd3b52b02427c53e13cc8c6215428348592436750c34cefb7b983bbfa690084",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06297094,
+                  "compile_ms": 9.47506,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 840
+              },
+              {
+                "recipe": "core-787024",
+                "implementation": "3cc5c01a7770fcfef26ad4daa7ecc8ae3b024d5a99129f22532fd91b592aea2d",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0503087,
+                  "compile_ms": 11.054281,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1019
+              },
+              {
+                "recipe": "core-524888",
+                "implementation": "3e15872791a35c292be4243816cc72662d0907089074eb3215cf620570ec66f0",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050162495,
+                  "compile_ms": 12.450744,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 938
+              },
+              {
+                "recipe": "core-262680",
+                "implementation": "448333e936d76086b18573910c4430c6fcce0ccffa9b981724002a709d84dadf",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0519979,
+                  "compile_ms": 11.66818,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 866
+              },
+              {
+                "recipe": "core-568",
+                "implementation": "449bac6a5e289f5eb671b06bb66660f936a015a09937de65d320a27959c0cde1",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06698954,
+                  "compile_ms": 9.232301,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 764
+              },
+              {
+                "recipe": "core-524320",
+                "implementation": "454404f4ccee946cd0a188ea9695a36257b97052741ec066a4b27d6649a70fa8",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049121615,
+                  "compile_ms": 12.053042,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 964
+              },
+              {
+                "recipe": "core-112",
+                "implementation": "4660061f4c0caabaa89f685e4b6c32ef43a10b67f68b13b3c6a03bbefc727610",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06652886,
+                  "compile_ms": 10.159004,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 802
+              },
+              {
+                "recipe": "core-786432",
+                "implementation": "4b2f0b41d20f539b5d8bf7b8467566cffc71445ff08a9c0e70010b957d8f0d4d",
+                "checks_passed": true,
+                "rules": [
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050504685,
+                  "compile_ms": 8.84324,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1066
+              },
+              {
+                "recipe": "core-524808",
+                "implementation": "4bbbd919d3c6c30b2695e06830c1862f31cc121816c1aa2a9c6c1767d1527e46",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04996127,
+                  "compile_ms": 10.123754,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 976
+              },
+              {
+                "recipe": "core-524368",
+                "implementation": "4d424caff9fb0d9b9f0ba2f910f45e53d4650573b07cf06848c072973b0818bd",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.096109865,
+                  "compile_ms": 10.799382,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 989
+              },
+              {
+                "recipe": "core-524312",
+                "implementation": "501acc0d4c5c751df4b84d138a8f6b35eab6b6fa2d6591914d4b95a775a457cd",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.09694820500000001,
+                  "compile_ms": 10.429471,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 963
+              },
+              {
+                "recipe": "core-262208",
+                "implementation": "5041ee6aca61b4a5a44009aec73df51c5331ea7bf3288ab0914247d890169de4",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.053423225000000005,
+                  "compile_ms": 9.514482,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 912
+              },
+              {
+                "recipe": "core-787000",
+                "implementation": "52f78cb5b76ad480b4436b561d05fb40162bdcc0aedae498c67df153c65a10d1",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049835685,
+                  "compile_ms": 11.193558,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 930
+              },
+              {
+                "recipe": "core-786456",
+                "implementation": "53e307c9777a78c2340b679e7222bacc9c4f31ea6d3053a7eb00c1465e918fe5",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049581285,
+                  "compile_ms": 10.28523,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1005
+              },
+              {
+                "recipe": "core-64",
+                "implementation": "58d3c0720a6fac91490c75cf7384392f5d89b91824e45d3277d731247f5256c3",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.064216435,
+                  "compile_ms": 8.476868,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 870
+              },
+              {
+                "recipe": "core-524352",
+                "implementation": "594dd1fca19bbe68a469da6bdb7789415939dfa771f8926a37399e6f374eab1d",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050244449999999996,
+                  "compile_ms": 9.440779,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 994
+              },
+              {
+                "recipe": "core-262736",
+                "implementation": "5a30aaf98137977249e6128802b8af50943d7e9e3408a363f518e4b05ba99cc7",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05219686,
+                  "compile_ms": 11.499755,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 895
+              },
+              {
+                "recipe": "core-600",
+                "implementation": "5b1ae94b499a832671c00f844d04bfa52de1dcf02959dffa4947c4e7f41841c9",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06827217,
+                  "compile_ms": 9.494276,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 814
+              },
+              {
+                "recipe": "core-786496",
+                "implementation": "5b58124fe2428b7379ac2a8d1ec7341ccc6482aabe4feccfcb729a761e90b0eb",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04842216,
+                  "compile_ms": 10.45196,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1036
+              },
+              {
+                "recipe": "core-576",
+                "implementation": "5bf04e5511a53ba94ff151f588248a957884de54808c44c41c2def8d4d7e184d",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06867814,
+                  "compile_ms": 7.657184,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 858
+              },
+              {
+                "recipe": "core-786528",
+                "implementation": "5d3597603754dd6858fc7721522d2cea58ed9ae83ad167a3949ef5a2b1946b80",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051653325,
+                  "compile_ms": 9.753108,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 973
+              },
+              {
+                "recipe": "core-262688",
+                "implementation": "5d5263ebb1dd3a8c4cde63e4e06cec9ba3cc08d78b512237dda7d80c32c25ab9",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.09748709,
+                  "compile_ms": 10.365407,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 870
+              },
+              {
+                "recipe": "core-262248",
+                "implementation": "6183e0c07155d9acf7d39c948f35f9b2498f303515ebd541357e1d6141428ff6",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.053757965000000005,
+                  "compile_ms": 9.890588,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 813
+              },
+              {
+                "recipe": "core-524832",
+                "implementation": "6558983b61bdcf07a729ff631beb54422d130f579b643ea15cbb4f649ff12cc5",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.08888262499999999,
+                  "compile_ms": 10.616698,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 952
+              },
+              {
+                "recipe": "core-524344",
+                "implementation": "66d33aefdd77d968b0d34973f87dc208d4b459ffca36e2444cf870e321127d82",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.058148445,
+                  "compile_ms": 10.140405,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 900
+              },
+              {
+                "recipe": "core-524384",
+                "implementation": "6751c16537f5ac6c63cfa9b98c1c3b633a3c9d022f851ebff17f8d9ee3e6fe68",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.10438204000000001,
+                  "compile_ms": 11.403769,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 931
+              },
+              {
+                "recipe": "core-524288",
+                "implementation": "6ab757cd7e0642c5b10aa93e3bed0bc5838f6fdd56cacc32cc147a5a52c01043",
+                "checks_passed": true,
+                "rules": [
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.048336149999999994,
+                  "compile_ms": 9.553013,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1024
+              },
+              {
+                "recipe": "core-262152",
+                "implementation": "7112dc79df6ed88c1cd8a58866b9cfaf4f6388c7154a86358e7688ecb8d58684",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06870097,
+                  "compile_ms": 10.859059,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 906
+              },
+              {
+                "recipe": "core-524400",
+                "implementation": "7138d117476d6c81a8d791c224665c45efae4ddaa7c22773b987276f0712590b",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04962027,
+                  "compile_ms": 9.909071,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 926
+              },
+              {
+                "recipe": "core-524880",
+                "implementation": "73049e0a5c0c7b1add7d455979dc296d8b8218350209ba49cd5daad240605bc1",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050073025,
+                  "compile_ms": 9.796822,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 977
+              },
+              {
+                "recipe": "core-786464",
+                "implementation": "748bd877e9c1a3f5d4cbd068dcf2d23504527d0e64d31b61ba3cf73eee572a9e",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.09975803,
+                  "compile_ms": 12.439148,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1006
+              },
+              {
+                "recipe": "core-524872",
+                "implementation": "7581840d4bc4eada9ade774a4c955a8280db0dc099d7819281c18e17ed523b7e",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049569845,
+                  "compile_ms": 9.629488,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 943
+              },
+              {
+                "recipe": "core-262232",
+                "implementation": "76ed35a4eb8636b16ed2c6a7d12ff3cbd511ac730b35fe272ab6b55b1384316d",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.09729558499999999,
+                  "compile_ms": 9.504448,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 871
+              },
+              {
+                "recipe": "core-262768",
+                "implementation": "7c274de7840dd9ddbeacc4aa5cf850bce4450d49f84a55508b1d75b6c75cd31a",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052430569999999996,
+                  "compile_ms": 10.421664,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 832
+              },
+              {
+                "recipe": "core-786448",
+                "implementation": "7d075c757208d17791446dcb2587300edfdd5e7034171c754ebee3933e68d551",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.10301387000000001,
+                  "compile_ms": 11.295015,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1041
+              },
+              {
+                "recipe": "core-787016",
+                "implementation": "7e9e52dae22fb7b5e9e1c44f6285cc8f046b4ad12b5ab2ebe23e2fc3246cb908",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.090896905,
+                  "compile_ms": 10.547798,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 985
+              },
+              {
+                "recipe": "core-552",
+                "implementation": "7f4f5516090107f02960676923f2cc4b24b031142ce3cc3326d3d5cf1e7a6d83",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06669146000000001,
+                  "compile_ms": 6.243729,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 789
+              },
+              {
+                "recipe": "core-560",
+                "implementation": "8673d259657b84c3d978da5e94dd2b5342dbbf724744ef0588ebad4d9b4eb448",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06784648,
+                  "compile_ms": 8.98616,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 800
+              },
+              {
+                "recipe": "core-787008",
+                "implementation": "867d1d066edb515de0537886cbfab9592b819cb0c6bb5b8d24f1f22f566b586f",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04939139,
+                  "compile_ms": 10.926968,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1024
+              },
+              {
+                "recipe": "core-786968",
+                "implementation": "8aad8ea64879fd17eabff3b63beb5d3bf86492183307d6079808c42748d6ed32",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049696505,
+                  "compile_ms": 12.544104,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 990
+              },
+              {
+                "recipe": "core-262200",
+                "implementation": "8b34de896ce0cfb943dfb0dac0bf8b60c133a42c6725323a8c7e68114ac3404a",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05184376,
+                  "compile_ms": 10.36261,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 818
+              },
+              {
+                "recipe": "core-524856",
+                "implementation": "8c95baccd5aac1d64effdf6126e9189e551481e44ca4a12953ab0c8bc45f3cb4",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0496645,
+                  "compile_ms": 11.196186,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2228224
+                },
+                "code_bytes": 888
+              },
+              {
+                "recipe": "core-524376",
+                "implementation": "8cdd27383ad8e6557caa8a3277e81334e7ee02a24a9c94c98e36e663b0a4b31f",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04947251,
+                  "compile_ms": 9.762841,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 953
+              },
+              {
+                "recipe": "core-524864",
+                "implementation": "8ef6206f9bb93184c2c5804218e554163f1b7b8cc6cc5a9c54e0027e5c591c02",
+                "checks_passed": true,
+                "rules": [
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05138123,
+                  "compile_ms": 9.34062,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 982
+              },
+              {
+                "recipe": "core-262216",
+                "implementation": "90963901359a5fd812051f19b866e0433a965d2e94440a7f48cc8da81a41e7c2",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.053141295,
+                  "compile_ms": 10.248537,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 876
+              },
+              {
+                "recipe": "core-524304",
+                "implementation": "91693bd71a36055f37e4e52e8748adb12fe83734e7a1302187338fced7fc539f",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049684225,
+                  "compile_ms": 10.460223,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 999
+              },
+              {
+                "recipe": "core-524360",
+                "implementation": "929f4ca7644ea9f31ac0ffb477cfe3269cdf223e8b1033b5d7511b0fcef4ec93",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050042095,
+                  "compile_ms": 10.527165,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 958
+              },
+              {
+                "recipe": "core-262224",
+                "implementation": "9300ce30c67111597e1d15b0fc315e4d269c9d2dfe58cb780dcee2600b7107a9",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051750065,
+                  "compile_ms": 10.223874,
+                  "compile_peak_bytes": 5111808,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 907
+              },
+              {
+                "recipe": "core-786976",
+                "implementation": "935bcc7766b2b0eb555b1bb24ddae403ba804a1f867593f303e606091c059aa9",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05085683,
+                  "compile_ms": 16.438316,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 994
+              },
+              {
+                "recipe": "core-262664",
+                "implementation": "93671345069da786cb79c59dfbbc016d45157634278c861802421ecca7c6deae",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052983760000000005,
+                  "compile_ms": 10.655788,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 894
+              },
+              {
+                "recipe": "core-48",
+                "implementation": "93d928e587061525e11c92bfc73d667fb24dc9256c8e9a10da57cb89a9b46e55",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06747037,
+                  "compile_ms": 7.05604,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 812
+              },
+              {
+                "recipe": "core-787064",
+                "implementation": "9b5f4cda26a02bf1d381854aa3e3ae73a08757f437ede412c06157b185e06f2d",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.04673457,
+                  "compile_ms": 11.963094,
+                  "compile_peak_bytes": 5767168,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 920
+              },
+              {
+                "recipe": "core-524912",
+                "implementation": "9bf54a9979580a22a47b97b0205255d6311c330730ddb35d2a7a0a2690ee0a26",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050015925,
+                  "compile_ms": 11.586719,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 914
+              },
+              {
+                "recipe": "core-262728",
+                "implementation": "9c6929c3014cbbf1fa8092afef9671953dd7a2d76d8a591805913f1dd0eeefa8",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051626265,
+                  "compile_ms": 10.468766,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 861
+              },
+              {
+                "recipe": "core-262256",
+                "implementation": "9f9796c3b25f22aaad2812b04ecfa0c88c7f4b132f2c90176e360612e9afd8bd",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.066779015,
+                  "compile_ms": 10.034826,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 844
+              },
+              {
+                "recipe": "core-528",
+                "implementation": "9fee6f1c561722564a87f46ade2e00b3fae7d492d79b0fd3fa474897a97a8580",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06647736000000001,
+                  "compile_ms": 7.819815,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 863
+              },
+              {
+                "recipe": "core-524816",
+                "implementation": "a077b7ce7d5d3cb3beb21b4ed3713312ed1e736547d4fc6010a225dec97bdfef",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06867385000000001,
+                  "compile_ms": 7.625556,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 987
+              },
+              {
+                "recipe": "core-262776",
+                "implementation": "a2de2142b851cb4b8d69c9c6997dd830edfc024452461d8fda1ec83f3307f5a7",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052014115,
+                  "compile_ms": 6.780689,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 796
+              },
+              {
+                "recipe": "core-262184",
+                "implementation": "a584babc1eaa6ae53f284697b5164c506b4b6550f50ebaf53a8246f79b7c9344",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052023945,
+                  "compile_ms": 10.77391,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 843
+              },
+              {
+                "recipe": "core-524840",
+                "implementation": "a5a1bed607e88cf21107bf02a7421a7dd066c016acdf6239e0039d352124e06d",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.07409567,
+                  "compile_ms": 9.740903,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 913
+              },
+              {
+                "recipe": "core-786552",
+                "implementation": "a8b1a04ded4db5a6ce22e0cb3b1214f9d4e2b024d0b56c2655253bdd7a01fc8a",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05206615,
+                  "compile_ms": 12.086349,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 932
+              },
+              {
+                "recipe": "core-624",
+                "implementation": "b01698a6613c02f69f20b21318496d3d836f4e3e21e5ddecb21c467c365b47b5",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0669291,
+                  "compile_ms": 9.320345,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 790
+              },
+              {
+                "recipe": "core-512",
+                "implementation": "b1d7c41ac84f0cfd44b4fda8f33c33128570022e79c1f1596454d08a840508c4",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06321460000000001,
+                  "compile_ms": 8.843697,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 888
+              },
+              {
+                "recipe": "core-80",
+                "implementation": "b32e4c2c209d184f67ebb23577eb1190d03585cbffb4291d82b5deed0a84fb2b",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.067855715,
+                  "compile_ms": 6.539667,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 865
+              },
+              {
+                "recipe": "core-616",
+                "implementation": "ba67b4152d607a799db68bf9a9fbc0a2fd254c84091ab22f6414728cf16f9f51",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.066827955,
+                  "compile_ms": 6.759867,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 759
+              },
+              {
+                "recipe": "core-262696",
+                "implementation": "ba9bdf9a3f1369938baa4ead0936335e1e75229a37cf581fd728147662490d33",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.065658035,
+                  "compile_ms": 9.99267,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 831
+              },
+              {
+                "recipe": "core-104",
+                "implementation": "bd1aeeba4d6abad19cbb24c8bc5502869a9946a21adaaa51728b056cdf278f17",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.066746295,
+                  "compile_ms": 9.262632,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 771
+              },
+              {
+                "recipe": "core-786536",
+                "implementation": "c5a4095b8d23197251832bc58a077c3334b259c53a861aae8e063f4d764c81bc",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.094026205,
+                  "compile_ms": 10.181637,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 937
+              },
+              {
+                "recipe": "core-262672",
+                "implementation": "c7c702289fa796b4497818f57a7b78f897743837a5d2c021e942a476d9dbb010",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052223565,
+                  "compile_ms": 11.619397,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 905
+              },
+              {
+                "recipe": "core-592",
+                "implementation": "c99ec742a4513a0482c802631c44890143ebd5e8d68bd57dcca4e1e53e3d37d8",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.07559627,
+                  "compile_ms": 9.503469,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 853
+              },
+              {
+                "recipe": "core-524920",
+                "implementation": "cb795be89f2f58db127287df2979254e1273350b2b76a9c6a355ccb3f65d75e9",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.050624195,
+                  "compile_ms": 11.432621,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 878
+              },
+              {
+                "recipe": "core-786512",
+                "implementation": "d03704b83a1b88640bab56de0073fca00ce1e2172afe0827537dc2727f5d13d7",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051390885,
+                  "compile_ms": 10.928699,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 1031
+              },
+              {
+                "recipe": "core-0",
+                "implementation": "d09a516b56f43b94b0146024ca6393495259d7258095d46efcf2f7b415faf81b",
+                "checks_passed": true,
+                "measured": {
+                  "ns_per_element": 0.11728525000000001,
+                  "compile_ms": 6.755031,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 900
+              },
+              {
+                "recipe": "core-786504",
+                "implementation": "d168084ec00d94c3d4240cc0351b800fbaf08c1a10d6420baa7d7d406677c8bb",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049997985,
+                  "compile_ms": 10.876114,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1000
+              },
+              {
+                "recipe": "core-786520",
+                "implementation": "d416f4edbdbc492d16fd02d4220a7c9a07abee2c7dd7c132059865325c149b5d",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05166769,
+                  "compile_ms": 10.336546,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 995
+              },
+              {
+                "recipe": "core-786480",
+                "implementation": "d4a61e160cede29a94650649e5ff26d36562f62b0b4ed96927dfed10604933ec",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049222525,
+                  "compile_ms": 10.603838,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 978
+              },
+              {
+                "recipe": "core-262264",
+                "implementation": "d567d7d077d0d225879e4565497f320ef0dd95f850bb1c00cabc373c6504e745",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05298233,
+                  "compile_ms": 10.276884,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 808
+              },
+              {
+                "recipe": "core-786944",
+                "implementation": "d9f21fa271c3e33f8e484529c7f83f1d666e840951e65c7a3731e824436a5aba",
+                "checks_passed": true,
+                "rules": [
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05648309,
+                  "compile_ms": 10.014381,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1054
+              },
+              {
+                "recipe": "core-262160",
+                "implementation": "da22eadc485ac023341e20aab7567794656dd8ba77a4c03c1c783b9fecb7f98a",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051076529999999995,
+                  "compile_ms": 9.955758,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2228224
+                },
+                "code_bytes": 917
+              },
+              {
+                "recipe": "core-786544",
+                "implementation": "dc27ff965bf8115b617f77410ba60dca1b1a06d34db0045e5c9aa49634c36580",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05399841,
+                  "compile_ms": 10.837083,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 968
+              },
+              {
+                "recipe": "core-262712",
+                "implementation": "dccbd32043631fbed5119f3bfe57db27b8b4ca37286a8acc6e142ce196ad271c",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05366838,
+                  "compile_ms": 9.917623,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 806
+              },
+              {
+                "recipe": "core-96",
+                "implementation": "ddb62bcb2b00262c5445c608445805fb7eee6d398e43d448c747316c047ceca9",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.068063855,
+                  "compile_ms": 8.345646,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 807
+              },
+              {
+                "recipe": "core-262744",
+                "implementation": "e23f3b2d6411951e0e913d5f06e0aa9619e2e29c250bd1bd3d9d16721e63f8fb",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051261605,
+                  "compile_ms": 10.159944,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 856
+              },
+              {
+                "recipe": "core-56",
+                "implementation": "e2e02abef524c6a390de3503991d0f057f9996c97e2f0bd7a793aa1284d88d4c",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06763345000000001,
+                  "compile_ms": 10.154786,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 776
+              },
+              {
+                "recipe": "core-524392",
+                "implementation": "e314d1920c039c2ebe817382677189e032bb09625be4ebc165fdfc24c9e988d4",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.10436195000000001,
+                  "compile_ms": 11.287121,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2228224
+                },
+                "code_bytes": 895
+              },
+              {
+                "recipe": "core-786960",
+                "implementation": "e3a53c28c321aa1e63ddbb4bd7d6262df9dd056af29cc8beee07ad17197923ca",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05282563,
+                  "compile_ms": 16.576649,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1029
+              },
+              {
+                "recipe": "core-524408",
+                "implementation": "e46d594af6c2e22a8fbb10096338fcb8eff58683d2fd84dc2c89631a45f7799b",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049828645000000005,
+                  "compile_ms": 11.186335,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 890
+              },
+              {
+                "recipe": "core-40",
+                "implementation": "e5bf3f4f32b290969dc079be6ead5c21afaf4c3d5784f74cbeb6c6c4d705be78",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06649655500000001,
+                  "compile_ms": 8.709066,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 801
+              },
+              {
+                "recipe": "core-786488",
+                "implementation": "e688f17947327903056bc212ab660c86e5e94460d7ea2d02258bf1feb1a16168",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.0510993,
+                  "compile_ms": 10.713749,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 942
+              },
+              {
+                "recipe": "core-520",
+                "implementation": "e7586d5d7d9d734ed69868eae758c86ad21ca6bbf9283135902206cda26b58d6",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.067776855,
+                  "compile_ms": 9.426189,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 852
+              },
+              {
+                "recipe": "core-786952",
+                "implementation": "e7881bb27baaf15f723aee052426720c92f906c09229fd34d11e556a9484e4b2",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.052786650000000004,
+                  "compile_ms": 11.158955,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 1018
+              },
+              {
+                "recipe": "core-8",
+                "implementation": "e7ec9b82ffb982c52890635f8bd9e0a71cb172b67d23cb3bd355a39d96712482",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load"
+                ],
+                "measured": {
+                  "ns_per_element": 0.066762565,
+                  "compile_ms": 11.592634,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 864
+              },
+              {
+                "recipe": "core-262176",
+                "implementation": "e80e36eb5cde89aa1fd9a05d0687c89fd98f3108513800aab9e64f52e8f38d11",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05103141,
+                  "compile_ms": 11.618456,
+                  "compile_peak_bytes": 5242880,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 882
+              },
+              {
+                "recipe": "core-787048",
+                "implementation": "e8aabfdf9779ad67a24d88395d6b24e39da239c8a55e11783ad049a74e622dee",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.08706981,
+                  "compile_ms": 10.672023,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 925
+              },
+              {
+                "recipe": "core-524336",
+                "implementation": "eb2a9294d55823e1c8871ef150a05a435d70a14eef18f7514f3d8d6cdc568a34",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.09617865,
+                  "compile_ms": 9.799283,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 936
+              },
+              {
+                "recipe": "core-787056",
+                "implementation": "ebbb3dabad2fc553d41386262338a2a617d4a088a92016e4df2d125efe8b7b25",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049716949999999996,
+                  "compile_ms": 10.29232,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 956
+              },
+              {
+                "recipe": "core-786992",
+                "implementation": "f1171e0f3301bc6a3a659aafadbca706f0df2876ca98117b09e9f9fb4b30bbdb",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.049855825,
+                  "compile_ms": 9.927461,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 966
+              },
+              {
+                "recipe": "core-262752",
+                "implementation": "f33184655abc729cbcaef601381a06359ce9ef6b4c4c357f110861948b8e5022",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051511105,
+                  "compile_ms": 11.878553,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 837
+              },
+              {
+                "recipe": "core-120",
+                "implementation": "f45d76d2f3008159b204d8cfaf6485365d4a3aed24a8ea4ceb8d5b3ff19960ec",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "direct-branch",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.06626123,
+                  "compile_ms": 9.148622,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 766
+              },
+              {
+                "recipe": "core-262168",
+                "implementation": "f5890a3a2fcb6a5429f83d93800ab8f5c064ddc2c985c36f64a0ecd64760ea06",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.051957249999999996,
+                  "compile_ms": 10.529026,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 881
+              },
+              {
+                "recipe": "core-88",
+                "implementation": "f7168ead8e29c4762e8a9e5955943948f107755acf456faa011ace05d9a77986",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "right-operand",
+                  "short-constant"
+                ],
+                "measured": {
+                  "ns_per_element": 0.066391885,
+                  "compile_ms": 9.550452,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 829
+              },
+              {
+                "recipe": "core-262704",
+                "implementation": "f789af8413a5e96667b0d0de796a1e27523a6e47ba820e012f1e46a280c0e5d4",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "skip-dead-jump",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05365473,
+                  "compile_ms": 9.262399,
+                  "compile_peak_bytes": 5505024,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 842
+              },
+              {
+                "recipe": "core-262192",
+                "implementation": "fb3035345d356fa5809f332f4a0037cb5d56ab22ec7311fd3165509506f9e358",
+                "checks_passed": true,
+                "rules": [
+                  "right-operand",
+                  "direct-branch",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.05197674,
+                  "compile_ms": 9.728755,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 854
+              },
+              {
+                "recipe": "core-524328",
+                "implementation": "fca3d27d549af5d8a99892db3b188312128d9ac205de5de04764eb063dedfd0e",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "direct-branch",
+                  "batch-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.045307755000000005,
+                  "compile_ms": 10.443747,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 925
+              },
+              {
+                "recipe": "core-584",
+                "implementation": "fd11a2ef22e21da4759acb6c6d38a4b9d189dbb7a60130da8f4c54f62730fcb3",
+                "checks_passed": true,
+                "rules": [
+                  "stack-load",
+                  "short-constant",
+                  "skip-dead-jump"
+                ],
+                "measured": {
+                  "ns_per_element": 0.10919648500000001,
+                  "compile_ms": 6.910118,
+                  "compile_peak_bytes": 5636096,
+                  "peak_bytes": 2490368
+                },
+                "code_bytes": 819
+              },
+              {
+                "recipe": "core-262240",
+                "implementation": "fd4e865f4b3cd21b180f07e696d1f94958311c9a0bea9c3f76de472e7811b970",
+                "checks_passed": true,
+                "rules": [
+                  "direct-branch",
+                  "short-constant",
+                  "unroll-byte-count"
+                ],
+                "measured": {
+                  "ns_per_element": 0.053603235,
+                  "compile_ms": 9.998583,
+                  "compile_peak_bytes": 5373952,
+                  "peak_bytes": 2359296
+                },
+                "code_bytes": 849
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

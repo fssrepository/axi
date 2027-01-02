@@ -44,3 +44,37 @@
   .migration-caption .button svg { transform: none }
   .explanation { margin-top: 0; font-size: 15px }
 }
+
+#migration { --tone: var(--accent) }
+#migration .runs { margin: 0; font-size: 14px }
+#migration .inline-link { margin-top: 16px }
+.code-pane pre { max-height: 360px; white-space: pre-wrap; overflow-wrap: anywhere }
+.run-example, .run-example label, .sequence { display: flex; align-items: center }
+.run-example {
+  margin-top: 26px; padding: 18px 22px; background: #131420; border: 1px solid #2e2f40;
+  border-radius: 12px; gap: 18px; justify-content: space-between; font-size: 14px;
+}
+.run-example label { gap: 12px; color: var(--muted) }
+.run-example strong { color: white; font-family: Plex, monospace }
+.run-example input { accent-color: var(--accent); cursor: pointer; margin: 0; width: clamp(80px, 12vw, 190px) }
+.sequence { gap: 6px }
+.sequence span {
+  display: grid; place-items: center; font: 16px Plex, monospace; width: clamp(32px, 3.6vw, 52px);
+  height: 40px; background: #252637; color: var(--muted); border-radius: 6px;
+}
+.sequence .best { color: #141127; background: var(--accent) }
+.run-example output { color: #66dabf; font-family: Plex, monospace }
+.run-example + .bridge { margin-top: 20px }
+@media (max-width: 760px) {
+  .run-example { flex-direction: column; padding: 16px; gap: 12px }
+  .run-example input { width: min(36vw, 175px) }
+  .sequence span { width: min(12vw, 52px) }
+  #migration .runs { font-size: 13px }
+  #migration .runs button { padding: 6px 9px }
+}
+@media (min-width: 901px) and (max-width: 1150px) {
+  .contract h3 { font-size: 16px }
+  .contract svg { width: 14px }
+  .contract .in { left: 1% }
+  .contract .out { right: 1% }
+}

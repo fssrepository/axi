@@ -1,5 +1,6 @@
 import { useState, type CSSProperties } from 'react'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
+import { repository } from '../components/Navigation'
 import { components } from './components'
 import './architecture.css'
 
@@ -8,8 +9,8 @@ export function Architecture() {
   return <section id="architecture" className="section">
     <div className="wrap">
       <div className="section-title">
-        <h2>System architecture</h2>
-        <p>Six components, one shared representation.</p>
+        <h2>Language and compiler</h2>
+        <a className="inline-link" href={repository + '/blob/master/compiler/PROGRAMS.md'} target="_blank" rel="noreferrer">Language reference <ArrowUpRight /></a>
       </div>
       <div className="components" role="group" aria-label="System components">
         {components.map(item => (
@@ -27,11 +28,12 @@ export function Architecture() {
           <div className="mono">{active.name} / {active.label}</div>
           <h3>{active.title}</h3>
           <p>{active.text}</p>
+          <a className="inline-link" href={repository + '/blob/master/' + active.path} target="_blank" rel="noreferrer">{active.link} <ArrowUpRight /></a>
         </div>
-        <div className="flow">
+        {active.demo ? <active.demo /> : <div className="flow">
           <div>{active.stages.map((step, index) => <span key={step}>{index > 0 && <ArrowRight size={17} />}{step}</span>)}</div>
           <p>{active.example}</p>
-        </div>
+        </div>}
       </div>
     </div>
   </section>
